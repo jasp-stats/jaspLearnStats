@@ -6,7 +6,7 @@
 \usage{
 pValues(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   alpha = 0.05,
   alternative = "twoSided",
   alternativeHypothesisFrequencyTable = FALSE,
@@ -39,8 +39,13 @@ pValues(
   plotWidth = 480,
   tDf = 30,
   tNcp = 0,
-  testStatisticSpecificationType = "testStatistic"
+  testStatisticSpecificationType = "testStatistic",
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 P Values

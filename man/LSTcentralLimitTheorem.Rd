@@ -6,7 +6,7 @@
 \usage{
 LSTcentralLimitTheorem(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   cltBinWidthType = "sturges",
   cltColorPalette = "colorblind",
   cltFirstOrLastSamples = 7,
@@ -33,8 +33,13 @@ LSTcentralLimitTheorem(
   samplingDistExplain = FALSE,
   samplingDistShow = TRUE,
   samplingDistShowNormal = TRUE,
-  samplingDistShowRugs = TRUE
+  samplingDistShowRugs = TRUE,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Central Limit Theorem

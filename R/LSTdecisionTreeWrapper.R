@@ -19,9 +19,11 @@
 
 #' Statistical Test Decision Tree
 #'
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 LSTdecisionTree <- function(
           data = NULL,
-          version = "0.97.1",
+          version = "1",
           displayFullTree = TRUE,
           nCatPredictor = "nCatPredictorTwo",
           nOutcomeVariables = "nOutcomeOne",
@@ -31,14 +33,15 @@ LSTdecisionTree <- function(
           plotWidth = 480,
           repCatPredictor = "noRepCatPredictor",
           typeOutcomeVariables = "typeOutcomeCont",
-          typePredictor = "typePredictorCat") {
+          typePredictor = "typePredictorCat",
+          ...) {
 
-   defaultArgCalls <- formals(jaspLearnStats::LSTdecisionTree)
-   defaultArgs <- lapply(defaultArgCalls, eval)
-   options <- as.list(match.call())[-1L]
-   options <- lapply(options, eval)
-   defaults <- setdiff(names(defaultArgs), names(options))
-   options[defaults] <- defaultArgs[defaults]
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to LSTdecisionTree must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("LSTdecisionTree has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
@@ -48,5 +51,7 @@ LSTdecisionTree <- function(
    }
 
 
+   # Options not given in the call get their default from the form, which can depend on the other options.
+   options <- options[names(options) %in% names(match.call())[-1L]]
    return(jaspBase::runWrappedAnalysis("jaspLearnStats", "LSTdecisionTree", "LSTdecisionTree.qml", options, version, TRUE))
 }

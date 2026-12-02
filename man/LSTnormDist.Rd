@@ -6,7 +6,7 @@
 \usage{
 LSTnormDist(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   andersonDarling = FALSE,
   biasCorrected = FALSE,
   ciInterval = FALSE,
@@ -56,7 +56,8 @@ LSTnormDist(
   summary = TRUE,
   upper_min = 0,
   varValue = 1,
-  variable = list(types = list(), value = "")
+  variable = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -86,8 +87,8 @@ Defaults to \code{FALSE}.}
 
 \item{highlightType, }{Select the bounds of the interval to display: Density is highlighted at the lower and upper bounds, the probability is displayed for the specified interval.
 \itemize{
-  \item \code{"lower"}
   \item \code{"upper"}
+  \item \code{"lower"}
   \item \code{"minmax"}
 }}
 
@@ -138,6 +139,9 @@ Defaults to \code{FALSE}.}
 
 \item{summary, }{Displays a descriptive table of the selected variable.
 Defaults to \code{TRUE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Demonstration of the Normal (Gaussian) distribution

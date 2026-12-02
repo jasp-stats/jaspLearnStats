@@ -6,7 +6,7 @@
 \usage{
 LSTsampleVariability(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   binomProb = 0.5,
   cltBinWidthType = "sturges",
   cltColorPalette = "colorblind",
@@ -32,8 +32,13 @@ LSTsampleVariability(
   svParentSize = 100,
   svParentSizeType = "svParentInfinite",
   svSampleShowType = "first",
-  svToSample = 7
+  svToSample = 7,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Sample Variability

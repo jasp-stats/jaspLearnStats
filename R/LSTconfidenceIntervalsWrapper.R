@@ -19,9 +19,11 @@
 
 #' Confidence Intervals
 #'
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 LSTconfidenceIntervals <- function(
           data = NULL,
-          version = "0.97.1",
+          version = "1",
           ciFirstOrLastSamples = 7,
           ciFromSample = 1,
           ciSampleShowType = "first",
@@ -44,14 +46,15 @@ LSTconfidenceIntervals <- function(
           setSeed = FALSE,
           sigma = 1,
           tableTreePlot = FALSE,
-          treePlot = TRUE) {
+          treePlot = TRUE,
+          ...) {
 
-   defaultArgCalls <- formals(jaspLearnStats::LSTconfidenceIntervals)
-   defaultArgs <- lapply(defaultArgCalls, eval)
-   options <- as.list(match.call())[-1L]
-   options <- lapply(options, eval)
-   defaults <- setdiff(names(defaultArgs), names(options))
-   options[defaults] <- defaultArgs[defaults]
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to LSTconfidenceIntervals must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("LSTconfidenceIntervals has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
@@ -64,5 +67,7 @@ LSTconfidenceIntervals <- function(
    for (name in optionsWithFormula) {
       if ((name %in% optionsWithFormula) && inherits(options[[name]], "formula")) options[[name]] = jaspBase::jaspFormula(options[[name]], data)   }
 
+   # Options not given in the call get their default from the form, which can depend on the other options.
+   options <- options[names(options) %in% names(match.call())[-1L]]
    return(jaspBase::runWrappedAnalysis("jaspLearnStats", "LSTconfidenceIntervals", "LSTconfidenceIntervals.qml", options, version, TRUE))
 }

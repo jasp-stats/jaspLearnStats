@@ -6,7 +6,7 @@
 \usage{
 LSTconfidenceIntervals(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   ciFirstOrLastSamples = 7,
   ciFromSample = 1,
   ciSampleShowType = "first",
@@ -29,8 +29,13 @@ LSTconfidenceIntervals(
   setSeed = FALSE,
   sigma = 1,
   tableTreePlot = FALSE,
-  treePlot = TRUE
+  treePlot = TRUE,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Confidence Intervals

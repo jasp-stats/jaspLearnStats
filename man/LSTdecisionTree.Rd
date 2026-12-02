@@ -6,7 +6,7 @@
 \usage{
 LSTdecisionTree(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   displayFullTree = TRUE,
   nCatPredictor = "nCatPredictorTwo",
   nOutcomeVariables = "nOutcomeOne",
@@ -16,8 +16,13 @@ LSTdecisionTree(
   plotWidth = 480,
   repCatPredictor = "noRepCatPredictor",
   typeOutcomeVariables = "typeOutcomeCont",
-  typePredictor = "typePredictorCat"
+  typePredictor = "typePredictorCat",
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Statistical Test Decision Tree

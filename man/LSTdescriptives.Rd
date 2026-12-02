@@ -6,7 +6,7 @@
 \usage{
 LSTdescriptives(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   LSdescContinuousDistributions = "skewedNormal",
   LSdescDiscreteDistributions = "binomialDist",
   LSdescDotPlot = TRUE,
@@ -36,8 +36,13 @@ LSTdescriptives(
   skewedNormalDistributionScale = 1,
   skewedNormalDistributionShape = 100,
   uniformDistributionLowerBound = 0,
-  uniformDistributionUpperBound = 5
+  uniformDistributionUpperBound = 5,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Descriptive Statistics

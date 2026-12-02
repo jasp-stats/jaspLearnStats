@@ -39,8 +39,8 @@
 #'    Defaults to \code{FALSE}.
 #' @param highlightType, Select the bounds of the interval to display: Density is highlighted at the lower and upper bounds, the probability is displayed for the specified interval.
 #' \itemize{
-#'   \item \code{"lower"}
 #'   \item \code{"upper"}
+#'   \item \code{"lower"}
 #'   \item \code{"minmax"}
 #' }
 #' @param histogram, Display a histogram of the selected variable with the number of specified bins.
@@ -74,9 +74,11 @@
 #'    Defaults to \code{FALSE}.
 #' @param summary, Displays a descriptive table of the selected variable.
 #'    Defaults to \code{TRUE}.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 LSTnormDist <- function(
           data = NULL,
-          version = "0.97.1",
+          version = "1",
           andersonDarling = FALSE,
           biasCorrected = FALSE,
           ciInterval = FALSE,
@@ -126,14 +128,15 @@ LSTnormDist <- function(
           summary = TRUE,
           upper_min = 0,
           varValue = 1,
-          variable = list(types = list(), value = "")) {
+          variable = list(types = list(), value = ""),
+          ...) {
 
-   defaultArgCalls <- formals(jaspLearnStats::LSTnormDist)
-   defaultArgs <- lapply(defaultArgCalls, eval)
-   options <- as.list(match.call())[-1L]
-   options <- lapply(options, eval)
-   defaults <- setdiff(names(defaultArgs), names(options))
-   options[defaults] <- defaultArgs[defaults]
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to LSTnormDist must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("LSTnormDist has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
@@ -146,5 +149,7 @@ LSTnormDist <- function(
    for (name in optionsWithFormula) {
       if ((name %in% optionsWithFormula) && inherits(options[[name]], "formula")) options[[name]] = jaspBase::jaspFormula(options[[name]], data)   }
 
+   # Options not given in the call get their default from the form, which can depend on the other options.
+   options <- options[names(options) %in% names(match.call())[-1L]]
    return(jaspBase::runWrappedAnalysis("jaspLearnStats", "LSTnormDist", "LSTnormDist.qml", options, version, TRUE))
 }

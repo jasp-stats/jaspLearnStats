@@ -6,7 +6,7 @@
 \usage{
 LSeffectSizes(
   data = NULL,
-  version = "0.97.1",
+  version = "1",
   deltaCohensU3 = FALSE,
   deltaNumberNeededToTreat = FALSE,
   deltaOverlap = FALSE,
@@ -45,8 +45,13 @@ LSeffectSizes(
   sigma1 = 1,
   sigma2 = 1,
   simulateData = FALSE,
-  simulateDataN = 100
+  simulateDataN = 100,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Effect Sizes
