@@ -177,8 +177,9 @@ switchOptions <- function(options) {
       groups   = "Group",
       yLabel   = "X",
       xLabel   = gettext("Group"),
-      addLines = FALSE,
-      horiz    = FALSE
+      addLines  = FALSE,
+      horiz     = FALSE,
+      testValue = NULL
     )
   }
 
@@ -278,7 +279,7 @@ switchOptions <- function(options) {
         vjust = 1),
       size = 5) +
     ggplot2::scale_x_continuous(
-      expression(X),
+      "X",
       breaks = xTicks,
       limits = xlim) +
     ggplot2::scale_y_continuous(
@@ -302,7 +303,7 @@ switchOptions <- function(options) {
       position = "identity") +
     ggplot2::scale_color_manual(values = c("Control" = jaspGraphs::JASPcolors("colorblind")[1], "Experimental" = jaspGraphs::JASPcolors("colorblind")[2])) +
     ggplot2::scale_fill_manual(values = c("Control" = jaspGraphs::JASPcolors("colorblind")[1], "Experimental" = jaspGraphs::JASPcolors("colorblind")[2])) +
-    ggplot2::scale_x_continuous(expression(X), breaks = xTicks, limits = range(xTicks)) +
+    ggplot2::scale_x_continuous("X", breaks = xTicks, limits = range(xTicks)) +
     ggplot2::scale_y_continuous(gettext("Count")) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw(legend.position = "right")
@@ -386,7 +387,7 @@ switchOptions <- function(options) {
         vjust = 1),
       size = 5) +
     ggplot2::scale_x_continuous(
-      expression(X),
+      "X",
       breaks = xTicks,
       limits = xlim) +
     ggplot2::scale_y_continuous(
@@ -697,12 +698,12 @@ switchOptions <- function(options) {
 
   plot <- plot +
     ggplot2::scale_x_continuous(
-      expression(X[1]),
+      "X\u2081",
       breaks = xTicks,
       limits = range(xTicks),
       oob    = scales::oob_keep) +
     ggplot2::scale_y_continuous(
-      expression(X[2]),
+      "X\u2082",
       breaks = yTicks,
       limits = range(yTicks),
       oob    = scales::oob_keep) +
@@ -729,8 +730,8 @@ switchOptions <- function(options) {
       data     = data,
       mapping  = ggplot2::aes(x = x, y = y),
       color    = "blue") +
-    ggplot2::scale_x_continuous(expression(X[1]), breaks = xlab, limits = range(xlab)) +
-    ggplot2::scale_y_continuous(expression(X[2]), breaks = ylab, limits = range(ylab)) +
+    ggplot2::scale_x_continuous("X\u2081", breaks = xlab, limits = range(xlab)) +
+    ggplot2::scale_y_continuous("X\u2082", breaks = ylab, limits = range(ylab)) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
 
@@ -815,12 +816,12 @@ switchOptions <- function(options) {
       mapping  = ggplot2::aes(x = x, y = y),
       color    = "blue") +
     ggplot2::scale_x_continuous(
-      expression(X[1]),
+      "X\u2081",
       breaks = xTicks,
       limits = range(xTicks),
       oob    = scales::oob_keep) +
     ggplot2::scale_y_continuous(
-      expression(X[2]),
+      "X\u2082",
       breaks = yTicks,
       limits = range(yTicks),
       oob    = scales::oob_keep) +
@@ -834,7 +835,7 @@ switchOptions <- function(options) {
       method  = "lm",
       formula = y ~ x) +
     ggplot2::geom_abline(
-      intercept = mu2,
+      intercept = mu2 - (rho * (sigma2/sigma1)) * mu1,
       slope     = rho * (sigma2/sigma1)
     )
   }
@@ -1101,14 +1102,14 @@ switchOptions <- function(options) {
     data  <- with(frequencies, data.frame(
       x_start = c(     0,        0,       pX,       pX),
       x_stop  = c(    pX,       pX,        1,        1),
-      y_start = c(     0,   C/(pX),        0, D/(1-pX)),
-      y_stop  = c(C/(pX),        1, D/(1-pX),        1),
+      y_start = c(     0,   B/(pX),        0, D/(1-pX)),
+      y_stop  = c(B/(pX),        1, D/(1-pX),        1),
       Outcome = c("P(X=1,Y=0)", "P(X=1,Y=1)", "P(X=0,Y=0)", "P(X=0,Y=1)")
     ))
     lab   <- with(frequencies, data.frame(
       x     = c(      pX/2,           pX/2,     (pX+1)/2,       (pX+1)/2),
-      y     = c((C/(pX))/2, (C/(pX) + 1)/2, (D/(1-pX)/2), (D/(1-pX)+1)/2),
-      label = round(c(C, A, D, B), 2)
+      y     = c((B/(pX))/2, (B/(pX) + 1)/2, (D/(1-pX)/2), (D/(1-pX)+1)/2),
+      label = round(c(B, A, D, C), 2)
     ))
   } else {
     data  <- with(frequencies, data.frame(
@@ -1162,14 +1163,14 @@ switchOptions <- function(options) {
     data   <- with(as.list(frequencies/sum(frequencies)), data.frame(
       x_start = c(     0,        0,      A+B,      A+B),
       x_stop  = c(   A+B,      A+B,        1,        1),
-      y_start = c(     0,  C/(A+B),        0,  D/(C+D)),
-      y_stop  = c(C/(A+B),        1, D/(C+D),        1),
+      y_start = c(     0,  B/(A+B),        0,  D/(C+D)),
+      y_stop  = c(B/(A+B),        1, D/(C+D),        1),
       Outcome = c("P(X=1,Y=0)", "P(X=1,Y=1)", "P(X=0,Y=0)", "P(X=0,Y=1)")
     ))
     lab   <- with(as.list(frequencies/sum(frequencies)), data.frame(
       x     = c(    (A+B)/2,       (A+B)/2,   (A+B+1)/2,     (A+B+1)/2),
-      y     = c((C/(A+B))/2, (C/(A+B)+1)/2, (D/(C+D))/2, (D/(C+D)+1)/2),
-      label = round(c(C, A, D, B), 2)
+      y     = c((B/(A+B))/2, (B/(A+B)+1)/2, (D/(C+D))/2, (D/(C+D)+1)/2),
+      label = round(c(B, A, D, C), 2)
     ))
   } else {
     data  <- with(as.list(frequencies/sum(frequencies)), data.frame(
@@ -1225,15 +1226,15 @@ switchOptions <- function(options) {
     dataP   <- with(frequencies, data.frame(
       x_start = c(     0,        0,       pX,       pX),
       x_stop  = c(    pX,       pX,        1,        1),
-      y_start = c(     0,   C/(pX),        0, D/(1-pX)),
-      y_stop  = c(C/(pX),        1, D/(1-pX),        1),
+      y_start = c(     0,   B/(pX),        0, D/(1-pX)),
+      y_stop  = c(B/(pX),        1, D/(1-pX),        1),
       Outcome = c("P(X=1,Y=0)", "P(X=1,Y=1)", "P(X=0,Y=0)", "P(X=0,Y=1)")
     ))
     dataS   <- with(as.list(data/sum(data)), data.frame(
       x_start = c(      0,        0,     A+B,     A+B),
       x_stop  = c(    A+B,      A+B,       1,       1),
-      y_start = c(      0,  C/(A+B),       0, D/(C+D)),
-      y_stop  = c(C/(A+B),        1, D/(C+D),       1),
+      y_start = c(      0,  B/(A+B),       0, D/(C+D)),
+      y_stop  = c(B/(A+B),        1, D/(C+D),       1),
       Outcome = c("P(X=1,Y=0)", "P(X=1,Y=1)", "P(X=0,Y=0)", "P(X=0,Y=1)")
     ))
   } else {

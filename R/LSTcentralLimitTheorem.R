@@ -474,10 +474,16 @@ LSTcentralLimitTheoremInternal <- function(jaspResults, dataset, options) {
 .getBinWidth <- function(variable, options) {
   binWidthType <- options[["cltBinWidthType"]]
   if (binWidthType == "doane") {  # https://en.wikipedia.org/wiki/Histogram#Doane's_formula
-    sigma.g1 <- sqrt((6*(length(variable) - 2)) / ((length(variable) + 1)*(length(variable) + 3)))
-    g1 <- mean(abs(variable)^3)
-    k <- 1 + log2(length(variable)) + log2(1 + (g1 / sigma.g1))
-    binWidthType <- k
+    n <- length(variable)
+    if (n <= 2) {
+      binWidthType <- 1
+    } else {
+      sigma.g1 <- sqrt((6 * (n - 2)) / ((n + 1) * (n + 3)))
+      centered <- variable - mean(variable)
+      m2 <- mean(centered^2)
+      g1 <- if (m2 == 0) 0 else abs(mean(centered^3) / (m2^(3/2)))
+      binWidthType <- 1 + log2(n) + log2(1 + (g1 / sigma.g1))
+    }
   } else if (binWidthType == "fd" && nclass.FD(variable) > 10000) { # FD-method will produce extreme number of bins and crash ggplot, mention this in footnote
     binWidthType <- 10000
   } else if (binWidthType == "manual") {

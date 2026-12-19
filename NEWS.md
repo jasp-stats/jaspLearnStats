@@ -16,6 +16,17 @@
 
 # jaspLearnStats (development version)
 
+## Fixed
+* Effect Sizes: pass `testValue = NULL` to `jaspTTests::.descriptivesPlotsRainCloudFill()` to fix a crash when plotting delta rainclouds.
+* Effect Sizes: fix swapped `P(X=1,Y=0)` and `P(X=0,Y=1)` cell heights and labels in Phi mosaic plots (population, simulation, and combined).
+* Effect Sizes: fix the combined Rho population regression line intercept (`mu2 - slope * mu1` instead of `mu2`).
+* Effect Sizes: replace plotmath `expression()` axis labels (`X`, `X[1]`, `X[2]`) with plain/Unicode strings (`X`, `X₁`, `X₂`) so interactive plot JSON serialization no longer fails with `No method asJSON S3 class: expression`.
+* Normal and Binomial distribution examples: fix relative QML import path from `"../../../jaspDistributions"` to `"../../jaspDistributions"` for installed modules.
+* Confidence Intervals: fix `treeTable` column `n` title (was `"Estimate"`) and 1-sample CI overtitle (was `"%s%% CI for Mean Difference"`, now `"%s%% CI for Mean"`).
+* Descriptives: pass `dataset` instead of `data` (which resolved to `utils::data`) in `.descExplanation()`.
+* Central Limit Theorem: compute standardized absolute skewness in Doane's bin-width formula (with guards for `n <= 2` and zero variance).
+* Sample Variability: leave empty cells as `NULL` in `.arrangePlotMat()` so `jaspGraphs::ggMatrixPlot()` plotly conversion does not fail on odd plot counts (or even counts with a continuation tile).
+
 
 
 ---

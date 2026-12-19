@@ -113,10 +113,10 @@ LSTconfidenceIntervalsInternal <- function(jaspResults, dataset = NULL, options)
 
   treeTable$addColumnInfo(name = "Repetition", type = "integer")
   treeTable$addColumnInfo(name = "mean", type = "number", title=gettext("Mean"))
-  treeTable$addColumnInfo(name = "n", title=gettext("Estimate"), type = "integer")
+  treeTable$addColumnInfo(name = "n", type = "integer")
   treeTable$addColumnInfo(name = "sd", type = "number")
 
-  thisOverTitle <- gettextf("%s%% CI for Mean Difference", options$confidenceIntervalInterval * 100)
+  thisOverTitle <- gettextf("%s%% CI for Mean", options$confidenceIntervalInterval * 100)
   treeTable$addColumnInfo(name="lower", type = "number", title = gettext("Lower"), overtitle = thisOverTitle)
   treeTable$addColumnInfo(name="upper", type = "number", title = gettext("Upper"), overtitle = thisOverTitle)
   treeTable$addColumnInfo(name = "successfulCI", type = "string", title=gettextf("CI contains %s?", "μ"))

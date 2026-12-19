@@ -282,11 +282,12 @@ LSTsampleVariabilityInternal <- function(jaspResults, dataset, options) {
         plot <- ggplot2::ggplot() + ggplot2::theme_void() +
           ggplot2::annotate(geom = "text", x = 0, y = 0, label = tbc, size = 10)
       } else if(index == emptyIndex) {
-        plot <- ggplot2::ggplot() + ggplot2::theme_void()
+        plot <- NULL
       } else {
         plot <- plotList[[index]]
       }
-      plotMat[[r, c]] <- plot
+      if (!is.null(plot))
+        plotMat[[r, c]] <- plot
     }
   }
   return(plotMat)

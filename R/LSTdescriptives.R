@@ -73,22 +73,22 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
     distLimits <- c(mean - 4 * sd, mean + 4 * sd)
 
     dataset <- data.frame(x = .scaledSkewedNormal(100000, xi = mean, omega = sd, alpha = skew))
-    dataset <- subset(data, data$x > distLimits[1] & data$x < distLimits[2]) # remove values outside limits
+    dataset <- subset(dataset, dataset$x > distLimits[1] & dataset$x < distLimits[2]) # remove values outside limits
 
-    plot1Object <- .plotCTexampleDistribution(data)
+    plot1Object <- .plotCTexampleDistribution(dataset)
 
     allCTs <- options[["LSdescStatistics"]] == "LSdescMMM"
 
     if (options[["LSdescStatistics"]] == "LSdescMedian" | allCTs) {
-      plot1Object <- .visualExplanationMedian(plot1Object, data, options, colors)
+      plot1Object <- .visualExplanationMedian(plot1Object, dataset, options, colors)
       text <- "Text for Median:  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
     }
     if (options[["LSdescStatistics"]] == "LSdescMode" | allCTs) {
-      plot1Object <- .visualExplanationMode(plot1Object, data, options, colors)
+      plot1Object <- .visualExplanationMode(plot1Object, dataset, options, colors)
       text <- "Text for Mode:  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
     }
     if (options[["LSdescStatistics"]] == "LSdescMean" | allCTs) {
-      plot1Object <- .visualExplanationMean(plot1Object, data, options, colors)
+      plot1Object <- .visualExplanationMean(plot1Object, dataset, options, colors)
       text <- "Text for Mean : Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
     }
     if (allCTs) {
@@ -100,21 +100,21 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
     plot1 <- createJaspPlot(title = gettext("Visual Explanation"), width = 700, height = 700)
 
     if (options[["LSdescStatistics"]] == "LSdescRange") {
-      plot1$plotObject <- .visualExplanationRange(data, colors)
+      plot1$plotObject <- .visualExplanationRange(dataset, colors)
     } else if (options[["LSdescStatistics"]] == "LSdescQR") {
-      plot1$plotObject <- .visualExplanationQuartiles(data, colors)
+      plot1$plotObject <- .visualExplanationQuartiles(dataset, colors)
     } else if (options[["LSdescStatistics"]] == "LSdescSD") {
-      plot1$plotObject <- .visualExplanationStdDev(data, colors)$plot1
+      plot1$plotObject <- .visualExplanationStdDev(dataset, colors)$plot1
       plot2 <- createJaspPlot(title = gettext("Visual Explanation 2"), width = 700, height = 700)
-      plot2$plotObject <- .visualExplanationStdDev(data, colors)$plot2
+      plot2$plotObject <- .visualExplanationStdDev(dataset, colors)$plot2
       jaspResults[["descExplanation"]][["Plot2"]] <- plot2
       jaspResults[["descExplanation"]][["Plot2"]]$position <- 3
       plot3 <- createJaspPlot(title = gettext("Visual Explanation 3"), width = 700, height = 700)
-      plot3$plotObject <- .visualExplanationStdDev(data, colors)$plot3
+      plot3$plotObject <- .visualExplanationStdDev(dataset, colors)$plot3
       jaspResults[["descExplanation"]][["Plot3"]] <- plot3
       jaspResults[["descExplanation"]][["Plot3"]]$position <- 4
       plot4 <- createJaspPlot(title = gettext("Visual Explanation 4"), width = 700, height = 700)
-      plot4$plotObject <- .visualExplanationStdDev(data, colors)$plot4
+      plot4$plotObject <- .visualExplanationStdDev(dataset, colors)$plot4
       jaspResults[["descExplanation"]][["Plot4"]] <- plot4
       jaspResults[["descExplanation"]][["Plot4"]]$position <- 5
     }
