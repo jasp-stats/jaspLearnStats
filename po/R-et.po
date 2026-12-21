@@ -2,416 +2,458 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspLearnStats 0.95.0\n"
 "POT-Creation-Date: 2025-06-21 04:47\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 21:57+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jasplearnstats-r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Parent Distribution"
-msgstr ""
+msgstr "Algjaotus"
 
 msgid "Count: %i"
-msgstr ""
+msgstr "Arv: %i"
 
 msgid "Mean: %.2f"
-msgstr ""
+msgstr "Keskmine: %.2f"
 
 msgid "SE: %.2f"
-msgstr ""
+msgstr "SE: %.2f"
 
 msgid "SD: %.2f"
-msgstr ""
+msgstr "SD: %.2f"
 
 msgid "Sample Nr. %i"
-msgstr ""
+msgstr "Valim nr %i"
 
 msgid "... until Sample Nr. %i"
-msgstr ""
+msgstr "... kuni valimini nr %i"
 
 msgid "Samples"
-msgstr ""
+msgstr "Valimid"
 
 msgid "Std. Dev.: %.2f"
-msgstr ""
+msgstr "Standardhälve: %.2f"
 
 msgid "Sampling Distribution of the Mean"
-msgstr ""
+msgstr "Keskmise valimijaotus"
 
 msgid "Std. Dev: %.2f"
-msgstr ""
+msgstr "Standardhälve: %.2f"
 
 msgid "Coverage"
-msgstr ""
+msgstr "Katvus"
 
 msgid "Coverage %%"
-msgstr ""
+msgstr "Katvus %%"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Hinnang"
 
 msgid "%s%% CI for Mean Difference"
-msgstr ""
+msgstr "Keskmiste erinevuse %s%% CI"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid "CI contains %s?"
-msgstr ""
+msgstr "Kas CI sisaldab %s?"
 
 msgid "Tree Plot"
-msgstr ""
+msgstr "Puugraafik"
 
 msgid "Make sure to specify a lower bound that is lower than the upper bound for the x-axis."
-msgstr ""
+msgstr "Veenduge, et x-telje alumine piir oleks väiksem kui ülemine piir."
 
 msgid "Observed mean and %s%% CI"
-msgstr ""
+msgstr "Vaadeldud keskmine ja %s%% CI"
 
 msgid "Data plots"
-msgstr ""
+msgstr "Andmegraafikud"
 
 msgid "Dependent"
-msgstr ""
+msgstr "Sõltuv"
 
 msgid "Repetition %d"
-msgstr ""
+msgstr "Kordus %d"
 
 msgid "Convergence Plot"
-msgstr ""
+msgstr "Koondumisgraafik"
 
 msgid "Number of Replications"
-msgstr ""
+msgstr "Korduste arv"
 
 msgid "p(Coverage)"
-msgstr ""
+msgstr "p(katvus)"
 
 msgid "Rep"
-msgstr ""
+msgstr "Kordus"
 
 msgid "Decision Tree"
-msgstr ""
+msgstr "Otsustuspuu"
 
 msgid "Test choice"
-msgstr ""
+msgstr "Testi valik"
 
 msgid "Explanation"
-msgstr ""
+msgstr "Selgitus"
 
 msgid "Theoretical example distribution"
-msgstr ""
+msgstr "Teoreetiline näidisjaotus"
 
 msgid "Visual Explanation"
-msgstr ""
+msgstr "Visuaalne selgitus"
 
 msgid "Visual Explanation 2"
-msgstr ""
+msgstr "Visuaalne selgitus 2"
 
 msgid "Visual Explanation 3"
-msgstr ""
+msgstr "Visuaalne selgitus 3"
 
 msgid "Visual Explanation 4"
-msgstr ""
+msgstr "Visuaalne selgitus 4"
 
 msgid "Range"
-msgstr ""
+msgstr "Haare"
 
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 msgid "Max"
-msgstr ""
+msgstr "Max"
 
 msgid "1st quartile"
-msgstr ""
+msgstr "1. kvartiil"
 
 msgid "2nd quartile / \n Median"
 msgstr ""
+"2. kvartiil / \n"
+" mediaan"
 
 msgid "3rd quartile"
-msgstr ""
+msgstr "3. kvartiil"
 
 msgid "IQR"
-msgstr ""
+msgstr "IQR"
 
 msgid "Variance"
-msgstr ""
+msgstr "Dispersioon"
 
 msgid "-3 SD"
-msgstr ""
+msgstr "-3 SD"
 
 msgid "-2 SD"
-msgstr ""
+msgstr "-2 SD"
 
 msgid "-1 SD"
-msgstr ""
+msgstr "-1 SD"
 
 msgid "+1 SD"
-msgstr ""
+msgstr "+1 SD"
 
 msgid "+2 SD"
-msgstr ""
+msgstr "+2 SD"
 
 msgid "+3 SD"
-msgstr ""
+msgstr "+3 SD"
 
 msgid "Std. Dev."
-msgstr ""
+msgstr "Standardhälve"
 
 msgid "Median"
-msgstr ""
+msgstr "Mediaan"
 
 msgid "Mode"
-msgstr ""
+msgstr "Mood"
 
 msgid "Min: %.2f"
-msgstr ""
+msgstr "Min: %.2f"
 
 msgid "Max: %.2f"
-msgstr ""
+msgstr "Max: %.2f"
 
 msgid "Range: %.2f"
-msgstr ""
+msgstr "Haare: %.2f"
 
 msgid "1st quar. = %.2f"
-msgstr ""
+msgstr "1. kvart. = %.2f"
 
 msgid "2nd quar. / \n Median = %.2f"
 msgstr ""
+"2. kvart. / \n"
+" mediaan = %.2f"
 
 msgid "3rd quar. = %.2f"
-msgstr ""
+msgstr "3. kvart. = %.2f"
 
 msgid "IQR = %.2f"
-msgstr ""
+msgstr "IQR = %.2f"
 
 msgid "-%i SD"
-msgstr ""
+msgstr "-%i SD"
 
 msgid "+%i SD"
-msgstr ""
+msgstr "+%i SD"
 
 msgid "Mean = %.2f"
-msgstr ""
+msgstr "Keskmine = %.2f"
 
 msgid "Std. Dev. = %.2f"
-msgstr ""
+msgstr "Standardhälve = %.2f"
 
 msgid "Dotplot"
-msgstr ""
+msgstr "Punktdiagramm"
 
 msgid "No variance: All values are equal."
-msgstr ""
+msgstr "Dispersioon puudub: kõik väärtused on võrdsed."
 
 msgid "All values unique, \n no mode defined."
 msgstr ""
+"Kõik väärtused on unikaalsed, \n"
+" mood on määramata."
 
 msgid "Mode = %1$i \n (Count = %2$i)"
 msgstr ""
+"Mood = %1$i \n"
+" (arv = %2$i)"
 
 msgid "Mode = %1$.2f \n (Count = %2$i)"
 msgstr ""
+"Mood = %1$.2f \n"
+" (arv = %2$i)"
 
 msgid "Mode = {%i"
-msgstr ""
+msgstr "Mood = {%i"
 
 msgid "Mode = /n {%.2f"
-msgstr ""
+msgstr "Mood = /n {%.2f"
 
 msgid "} \n (Count = %i)"
 msgstr ""
+"} \n"
+" (arv = %i)"
 
 msgid "Median = %.2f"
-msgstr ""
+msgstr "Mediaan = %.2f"
 
 msgid "2nd quar. / \n Median"
 msgstr ""
+"2. kvart. / \n"
+" mediaan"
 
 msgid "1st quar."
-msgstr ""
+msgstr "1. kvart."
 
 msgid "3rd quar."
-msgstr ""
+msgstr "3. kvart."
 
 msgid "to be added..."
-msgstr ""
+msgstr "lisatakse hiljem..."
 
 msgid "Theoretical distribution of the test statistic under H<sub>0</sub>"
-msgstr ""
+msgstr "Teststatistiku teoreetiline jaotus H<sub>0</sub> korral"
 
 msgid "Distribution plot"
-msgstr ""
+msgstr "Jaotusgraafik"
 
 msgid "Test statistic"
-msgstr ""
+msgstr "Teststatistik"
 
 msgid "Density"
-msgstr ""
+msgstr "Tihedus"
 
 msgid "Simulation under H<sub>0</sub>"
-msgstr ""
+msgstr "Simulatsioon H<sub>0</sub> korral"
 
 msgid "Observed test statistics"
-msgstr ""
+msgstr "Vaadeldud teststatistikud"
 
 msgid "Count"
-msgstr ""
+msgstr "Arv"
 
 msgid "Null dist."
-msgstr ""
+msgstr "Nulljaotus"
 
 msgid "Alt dist."
-msgstr ""
+msgstr "Alt. jaotus"
 
 msgid "Observed p-values"
-msgstr ""
+msgstr "Vaadeldud p-väärtused"
 
 msgid "p-values"
-msgstr ""
+msgstr "p-väärtused"
 
 msgid "Frequency Table"
-msgstr ""
+msgstr "Sagedustabel"
 
 msgid "Percent"
-msgstr ""
+msgstr "Protsent"
 
 msgid "Significant"
-msgstr ""
+msgstr "Oluline"
 
 msgid "Not significant"
-msgstr ""
+msgstr "Mitteoluline"
 
 msgid "Total"
-msgstr ""
+msgstr "Kokku"
 
 msgid "Simulation under H<sub>a</sub>"
-msgstr ""
+msgstr "Simulatsioon H<sub>a</sub> korral"
 
 msgid "Error Message"
-msgstr ""
+msgstr "Veateade"
 
 msgid "Population size too small. Cannot draw %1$i samples with size %2$i from a finite population of %3$i."
 msgstr ""
+"Üldkogum on liiga väike. Lõplikust üldkogumist suurusega %3$i ei saa võtta "
+"%1$i valimit mahuga %2$i."
 
 msgid "Statistics Summary"
-msgstr ""
+msgstr "Statistikute kokkuvõte"
 
 msgid "Population and simulation distribution"
-msgstr ""
+msgstr "Üldkogumi ja simulatsiooni jaotus"
 
 msgid "Population distribution"
-msgstr ""
+msgstr "Üldkogumi jaotus"
 
 msgid "Simulation distribution"
-msgstr ""
+msgstr "Simulatsiooni jaotus"
 
 msgid "Raincloud plot"
-msgstr ""
+msgstr "Vihmapilvediagramm"
 
 msgid "Group"
-msgstr ""
+msgstr "Rühm"
 
 msgid "Control"
-msgstr ""
+msgstr "Kontroll"
 
 msgid "Experimental"
-msgstr ""
+msgstr "Katse"
 
 msgid "Population"
-msgstr ""
+msgstr "Üldkogum"
 
 msgid "Simulation"
-msgstr ""
+msgstr "Simulatsioon"
 
 msgid "95%% CI"
-msgstr ""
+msgstr "95%% CI"
 
 msgid "Cohen's d"
-msgstr ""
+msgstr "Coheni d"
 
 msgid "Cohen's U%1$s"
-msgstr ""
+msgstr "Coheni U%1$s"
 
 msgid "Overlap"
-msgstr ""
+msgstr "Kattuvus"
 
 msgid "Probability of superiority"
-msgstr ""
+msgstr "Paremuse tõenäosus"
 
 msgid "Number needed to treat*"
-msgstr ""
+msgstr "Ravivajadusarv*"
 
 msgid "The number needed to treat is based on a %1$s event rate."
-msgstr ""
+msgstr "Ravivajadusarv põhineb sündmuste määral %1$s."
 
 msgid "Cohen's %1$s is a measure of the standardized difference between two groups. The rules of thumbs for interpreting the measure are:<ul><li>Small: %1$s = 0.20 </li> <li>Medium: %1$s = 0.50</li><li>Large: %1$s = 0.80</li></ul>"
 msgstr ""
+"Coheni %1$s on kahe rühma standarditud erinevuse mõõt. Mõõdu tõlgendamise "
+"rusikareeglid on:<ul><li>Väike: %1$s = 0,20 </li> <li>Keskmine: %1$s = 0,50</"
+"li><li>Suur: %1$s = 0,80</li></ul>"
 
 msgid "- Cohen's U%1$s corresponds to the proportion of the control group that is surpassed by the upper upper half of the experimental group."
 msgstr ""
+"- Coheni U%1$s vastab kontrollrühma osakaalule, mille katserühma ülemine "
+"pool ületab."
 
 msgid "- Overlap corresponds to the common are of the control and experimental density."
 msgstr ""
+"- Kattuvus vastab kontrollrühma ja katserühma tiheduste ühisele pindalale."
 
 msgid "- Probability of superiority corresponds to the probability that a randomly chosen participant from the experimental group will have higher value than a randomly chosen participant from the control group."
 msgstr ""
+"- Paremuse tõenäosus on tõenäosus, et juhuslikult valitud katserühma osaleja "
+"väärtus on suurem kui juhuslikult valitud kontrollrühma osaleja väärtus."
 
 msgid "- Number needed to treat corresponds to the number of participants in the experimental group that would be required to observe one more successful outcome than in the control group."
 msgstr ""
+"- Ravivajadusarv on katserühma osalejate arv, mis oleks vajalik, et "
+"täheldada ühte edukat tulemust rohkem kui kontrollrühmas."
 
 msgid "Pearson correlation"
-msgstr ""
+msgstr "Pearsoni korrelatsioon"
 
 msgid "Shared variance (R%1$s)"
-msgstr ""
+msgstr "Ühine dispersioon (R%1$s)"
 
 msgid "Pearson correlation coefficient %1$s is a measure of the relationship between two continuous variables. The rules of thumbs for interpreting the measure are:<ul><li>Small: %1$s = 0.10 </li> <li>Medium: %1$s = 0.30</li><li>Large: %1$s = 0.50</li></ul>"
 msgstr ""
+"Pearsoni korrelatsioonikordaja %1$s on kahe pideva tunnuse vahelise seose "
+"mõõt. Mõõdu tõlgendamise rusikareeglid on:<ul><li>Väike: %1$s = 0,10 </li> "
+"<li>Keskmine: %1$s = 0,30</li><li>Suur: %1$s = 0,50</li></ul>"
 
 msgid "- Shared variance (R%1$s) corresponds to proportion of variance shared common between the variables."
 msgstr ""
+"- Ühine dispersioon (R%1$s) vastab tunnuste ühise dispersiooni osakaalule."
 
 msgid "The specified phi, P(X), and P(Y) do not yield a valid contingency table. One of the frequencies would need to be negative."
 msgstr ""
+"Määratud phi, P(X) ja P(Y) ei anna kehtivat risttabelit. Üks sagedustest "
+"peaks olema negatiivne."
 
 msgid "Frequencies"
-msgstr ""
+msgstr "Sagedused"
 
 msgid "P(X=1)"
-msgstr ""
+msgstr "P(X=1)"
 
 msgid "P(Y=1)"
-msgstr ""
+msgstr "P(Y=1)"
 
 msgid "Phi coefficient"
-msgstr ""
+msgstr "Phi-kordaja"
 
 msgid "Odds ratio"
-msgstr ""
+msgstr "Šansside suhe"
 
 msgid "Risk ratio"
-msgstr ""
+msgstr "Riskide suhe"
 
 msgid "Risk difference"
-msgstr ""
+msgstr "Riskide vahe"
 
 msgid "Contingency coefficient %1$s is a measure of the relationship between two nominal variables. The rules of thumbs for interpreting the measure are:<ul><li>Weak: %1$s = 0.20 </li> <li>Moderate: %1$s = 0.30</li><li>Strong: %1$s = 0.40</li><li>Very Strong: %1$s = 0.70</li></ul>"
 msgstr ""
+"Kontingentsuskordaja %1$s on kahe nominaalse tunnuse vahelise seose mõõt. "
+"Mõõdu tõlgendamise rusikareeglid on:<ul><li>Nõrk: %1$s = 0,20 </li> <li>"
+"Mõõdukas: %1$s = 0,30</li><li>Tugev: %1$s = 0,40</li><li>Väga tugev: %1$s = "
+"0,70</li></ul>"
 
 msgid "- Odds ratio corresponds to the ratio of the odds of an event occuring in the experimental and control groups."
 msgstr ""
+"- Šansside suhe on sündmuse toimumise šansside suhe katse- ja kontrollrühmas."
 
 msgid "- Risk ratio corresponds to the ratio of the risk of an event occuring in the experimental and control groups."
 msgstr ""
+"- Riskide suhe on sündmuse toimumise riskide suhe katse- ja kontrollrühmas."
 
 msgid "- Risk difference corresponds to the difference in the risk of the event occuring between the experimental and control groups."
 msgstr ""
+"- Riskide vahe on sündmuse toimumise riskide vahe katse- ja kontrollrühma "
+"vahel."
