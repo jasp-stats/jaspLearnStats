@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspLearnStats 0.96.4.1\n"
 "POT-Creation-Date: 2026-12-26 04:43\n"
-"PO-Revision-Date: 2026-12-30 22:48+0000\n"
+"PO-Revision-Date: 2026-12-30 22:59+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -15,43 +15,43 @@ msgstr ""
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Parent Distribution"
-msgstr ""
+msgstr "Populationsfördelning"
 
 msgid "Count: %i"
-msgstr ""
+msgstr "Antal: %i"
 
 msgid "Mean: %.2f"
-msgstr ""
+msgstr "Medelvärde: %.2f"
 
 msgid "SE: %.2f"
-msgstr ""
+msgstr "Medelfel: %.2f"
 
 msgid "SD: %.2f"
-msgstr ""
+msgstr "SD: %.2f"
 
 msgid "Sample Nr. %i"
-msgstr ""
+msgstr "Stickprov nr %i"
 
 msgid "... until Sample Nr. %i"
-msgstr ""
+msgstr "… till och med stickprov nr %i"
 
 msgid "Samples"
-msgstr ""
+msgstr "Stickprov"
 
 msgid "Std. Dev.: %.2f"
-msgstr ""
+msgstr "Standardavvikelse: %.2f"
 
 msgid "Sampling Distribution of the Mean"
-msgstr ""
+msgstr "Medelvärdets stickprovsfördelning"
 
 msgid "Std. Dev: %.2f"
-msgstr ""
+msgstr "Standardavvikelse: %.2f"
 
 msgid "Coverage"
-msgstr ""
+msgstr "Täckning"
 
 msgid "Coverage %%"
-msgstr ""
+msgstr "Täckning %%"
 
 msgid "Mean"
 msgstr "Medelvärde"
@@ -69,79 +69,81 @@ msgid "Upper"
 msgstr "Övre"
 
 msgid "CI contains %s?"
-msgstr ""
+msgstr "Innehåller KI %s?"
 
 msgid "Tree Plot"
-msgstr ""
+msgstr "Intervalldiagram"
 
 msgid "Make sure to specify a lower bound that is lower than the upper bound for the x-axis."
-msgstr ""
+msgstr "Ange en nedre gräns för x-axeln som är lägre än den övre gränsen."
 
 msgid "Observed mean and %s%% CI"
-msgstr ""
+msgstr "Observerat medelvärde och %s %% KI"
 
 msgid "Data plots"
-msgstr ""
+msgstr "Datadiagram"
 
 msgid "Dependent"
 msgstr "Beroende"
 
 msgid "Repetition %d"
-msgstr ""
+msgstr "Upprepning %d"
 
 msgid "Convergence Plot"
-msgstr ""
+msgstr "Konvergensdiagram"
 
 msgid "Number of Replications"
-msgstr ""
+msgstr "Antal upprepningar"
 
 msgid "p(Coverage)"
-msgstr ""
+msgstr "p(täckning)"
 
 msgid "Rep"
-msgstr ""
+msgstr "Upprepn."
 
 msgid "Decision Tree"
 msgstr "Beslutsträd"
 
 msgid "Test choice"
-msgstr ""
+msgstr "Val av test"
 
 msgid "Explanation"
-msgstr ""
+msgstr "Förklaring"
 
 msgid "Theoretical example distribution"
-msgstr ""
+msgstr "Teoretisk exempelfördelning"
 
 msgid "Visual Explanation"
-msgstr ""
+msgstr "Visuell förklaring"
 
 msgid "Visual Explanation 2"
-msgstr ""
+msgstr "Visuell förklaring 2"
 
 msgid "Visual Explanation 3"
-msgstr ""
+msgstr "Visuell förklaring 3"
 
 msgid "Visual Explanation 4"
-msgstr ""
+msgstr "Visuell förklaring 4"
 
 msgid "Range"
 msgstr "Variationsbredd"
 
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 msgid "Max"
-msgstr ""
+msgstr "Max"
 
 msgid "1st quartile"
-msgstr ""
+msgstr "Första kvartilen"
 
 msgid "2nd quartile / \n Median"
 msgstr ""
+"Andra kvartilen / \n"
+" median"
 
 msgid "3rd quartile"
-msgstr ""
+msgstr "Tredje kvartilen"
 
 msgid "IQR"
 msgstr "Kvartilavstånd"
@@ -150,22 +152,22 @@ msgid "Variance"
 msgstr "Varians"
 
 msgid "-3 SD"
-msgstr ""
+msgstr "−3 SD"
 
 msgid "-2 SD"
-msgstr ""
+msgstr "−2 SD"
 
 msgid "-1 SD"
-msgstr ""
+msgstr "−1 SD"
 
 msgid "+1 SD"
-msgstr ""
+msgstr "+1 SD"
 
 msgid "+2 SD"
-msgstr ""
+msgstr "+2 SD"
 
 msgid "+3 SD"
-msgstr ""
+msgstr "+3 SD"
 
 msgid "Std. Dev."
 msgstr "Standardavvikelse"
@@ -177,244 +179,287 @@ msgid "Mode"
 msgstr "Typvärde"
 
 msgid "Min: %.2f"
-msgstr ""
+msgstr "Min: %.2f"
 
 msgid "Max: %.2f"
-msgstr ""
+msgstr "Max: %.2f"
 
 msgid "Range: %.2f"
-msgstr ""
+msgstr "Variationsbredd: %.2f"
 
 msgid "1st quar. = %.2f"
-msgstr ""
+msgstr "Första kvartilen = %.2f"
 
 msgid "2nd quar. / \n Median = %.2f"
 msgstr ""
+"Andra kvartilen / \n"
+" median = %.2f"
 
 msgid "3rd quar. = %.2f"
-msgstr ""
+msgstr "Tredje kvartilen = %.2f"
 
 msgid "IQR = %.2f"
-msgstr ""
+msgstr "Kvartilavstånd = %.2f"
 
 msgid "-%i SD"
-msgstr ""
+msgstr "−%i SD"
 
 msgid "+%i SD"
-msgstr ""
+msgstr "+%i SD"
 
 msgid "Mean = %.2f"
-msgstr ""
+msgstr "Medelvärde = %.2f"
 
 msgid "Std. Dev. = %.2f"
-msgstr ""
+msgstr "Standardavvikelse = %.2f"
 
 msgid "Dotplot"
-msgstr ""
+msgstr "Punktdiagram"
 
 msgid "No variance: All values are equal."
-msgstr ""
+msgstr "Ingen variation: Alla värden är lika."
 
 msgid "All values unique, \n no mode defined."
 msgstr ""
+"Alla värden är unika, \n"
+" inget typvärde är definierat."
 
 msgid "Mode = %1$i \n (Count = %2$i)"
 msgstr ""
+"Typvärde = %1$i \n"
+" (antal = %2$i)"
 
 msgid "Mode = %1$.2f \n (Count = %2$i)"
 msgstr ""
+"Typvärde = %1$.2f \n"
+" (antal = %2$i)"
 
 msgid "Mode = {%i"
-msgstr ""
+msgstr "Typvärde = {%i"
 
 msgid "Mode = /n {%.2f"
-msgstr ""
+msgstr "Typvärde = {%.2f"
 
 msgid "} \n (Count = %i)"
 msgstr ""
+"} \n"
+" (antal = %i)"
 
 msgid "Median = %.2f"
-msgstr ""
+msgstr "Median = %.2f"
 
 msgid "2nd quar. / \n Median"
 msgstr ""
+"Andra kvartilen / \n"
+" median"
 
 msgid "1st quar."
-msgstr ""
+msgstr "Första kvartilen"
 
 msgid "3rd quar."
-msgstr ""
+msgstr "Tredje kvartilen"
 
 msgid "to be added..."
-msgstr ""
+msgstr "Kommer senare …"
 
 msgid "Theoretical distribution of the test statistic under H<sub>0</sub>"
-msgstr ""
+msgstr "Teststorhetens teoretiska fördelning under H<sub>0</sub>"
 
 msgid "Distribution plot"
-msgstr ""
+msgstr "Fördelningsdiagram"
 
 msgid "Test statistic"
-msgstr ""
+msgstr "Teststorhet"
 
 msgid "Density"
 msgstr "Täthet"
 
 msgid "Simulation under H<sub>0</sub>"
-msgstr ""
+msgstr "Simulering under H<sub>0</sub>"
 
 msgid "Observed test statistics"
-msgstr ""
+msgstr "Observerade teststorheter"
 
 msgid "Count"
 msgstr "Antal"
 
 msgid "Null dist."
-msgstr ""
+msgstr "Nollfördelning"
 
 msgid "Alt dist."
-msgstr ""
+msgstr "Alternativfördelning"
 
 msgid "Observed p-values"
-msgstr ""
+msgstr "Observerade p-värden"
 
 msgid "p-values"
-msgstr ""
+msgstr "p-värden"
 
 msgid "Frequency Table"
-msgstr ""
+msgstr "Frekvenstabell"
 
 msgid "Percent"
 msgstr "Procent"
 
 msgid "Significant"
-msgstr ""
+msgstr "Signifikant"
 
 msgid "Not significant"
-msgstr ""
+msgstr "Inte signifikant"
 
 msgid "Total"
 msgstr "Totalt"
 
 msgid "Simulation under H<sub>a</sub>"
-msgstr ""
+msgstr "Simulering under H<sub>a</sub>"
 
 msgid "Error Message"
-msgstr ""
+msgstr "Felmeddelande"
 
 msgid "Population size too small. Cannot draw %1$i samples with size %2$i from a finite population of %3$i."
 msgstr ""
+"Populationen är för liten. Det går inte att dra %1$i stickprov av storleken "
+"%2$i ur en ändlig population med %3$i enheter."
 
 msgid "Statistics Summary"
-msgstr ""
+msgstr "Statistisk sammanfattning"
 
 msgid "Population and simulation distribution"
-msgstr ""
+msgstr "Populations- och simuleringsfördelning"
 
 msgid "Population distribution"
-msgstr ""
+msgstr "Populationsfördelning"
 
 msgid "Simulation distribution"
-msgstr ""
+msgstr "Simuleringsfördelning"
 
 msgid "Raincloud plot"
-msgstr ""
+msgstr "Regnmolnsdiagram"
 
 msgid "Group"
 msgstr "Grupp"
 
 msgid "Control"
-msgstr ""
+msgstr "Kontroll"
 
 msgid "Experimental"
-msgstr ""
+msgstr "Experiment"
 
 msgid "Population"
-msgstr ""
+msgstr "Population"
 
 msgid "Simulation"
-msgstr ""
+msgstr "Simulering"
 
 msgid "95%% CI"
-msgstr ""
+msgstr "95 %% KI"
 
 msgid "Cohen's d"
 msgstr "Cohens d"
 
 msgid "Cohen's U%1$s"
-msgstr ""
+msgstr "Cohens U%1$s"
 
 msgid "Overlap"
-msgstr ""
+msgstr "Överlappning"
 
 msgid "Probability of superiority"
-msgstr ""
+msgstr "Sannolikhet för överlägsenhet"
 
 msgid "Number needed to treat*"
-msgstr ""
+msgstr "Antal som behöver behandlas*"
 
 msgid "The number needed to treat is based on a %1$s event rate."
-msgstr ""
+msgstr "Antalet som behöver behandlas baseras på händelseandelen %1$s."
 
 msgid "Cohen's %1$s is a measure of the standardized difference between two groups. The rules of thumbs for interpreting the measure are:<ul><li>Small: %1$s = 0.20 </li> <li>Medium: %1$s = 0.50</li><li>Large: %1$s = 0.80</li></ul>"
 msgstr ""
+"Cohens %1$s är ett mått på den standardiserade skillnaden mellan två "
+"grupper. Vanliga riktlinjer för tolkningen är:<ul><li>Liten: %1$s = 0,20 </"
+"li> <li>Måttlig: %1$s = 0,50</li><li>Stor: %1$s = 0,80</li></ul>"
 
 msgid "- Cohen's U%1$s corresponds to the proportion of the control group that is surpassed by the upper upper half of the experimental group."
 msgstr ""
+"– Cohens U%1$s är andelen av kontrollgruppen vars värden ligger under "
+"experimentgruppens median."
 
 msgid "- Overlap corresponds to the common are of the control and experimental density."
 msgstr ""
+"– Överlappning är den gemensamma arean under kontroll- och "
+"experimentgruppens täthetskurvor."
 
 msgid "- Probability of superiority corresponds to the probability that a randomly chosen participant from the experimental group will have higher value than a randomly chosen participant from the control group."
 msgstr ""
+"– Sannolikhet för överlägsenhet är sannolikheten att en slumpmässigt vald "
+"deltagare i experimentgruppen har ett högre värde än en slumpmässigt vald "
+"deltagare i kontrollgruppen."
 
 msgid "- Number needed to treat corresponds to the number of participants in the experimental group that would be required to observe one more successful outcome than in the control group."
 msgstr ""
+"– Antal som behöver behandlas är det antal deltagare i experimentgruppen som "
+"krävs för att få ett ytterligare lyckat utfall jämfört med kontrollgruppen."
 
 msgid "Pearson correlation"
-msgstr ""
+msgstr "Pearsons korrelation"
 
 msgid "Shared variance (R%1$s)"
-msgstr ""
+msgstr "Gemensam varians (R%1$s)"
 
 msgid "Pearson correlation coefficient %1$s is a measure of the relationship between two continuous variables. The rules of thumbs for interpreting the measure are:<ul><li>Small: %1$s = 0.10 </li> <li>Medium: %1$s = 0.30</li><li>Large: %1$s = 0.50</li></ul>"
 msgstr ""
+"Pearsons korrelationskoefficient %1$s är ett mått på sambandet mellan två "
+"kontinuerliga variabler. Vanliga riktlinjer för tolkningen är:<ul><li>Litet: "
+"%1$s = 0,10 </li> <li>Måttligt: %1$s = 0,30</li><li>Stort: %1$s = 0,50</li></"
+"ul>"
 
 msgid "- Shared variance (R%1$s) corresponds to proportion of variance shared common between the variables."
 msgstr ""
+"– Gemensam varians (R%1$s) är andelen varians som variablerna har gemensamt."
 
 msgid "The specified phi, P(X), and P(Y) do not yield a valid contingency table. One of the frequencies would need to be negative."
 msgstr ""
+"Angivna värden på phi, P(X) och P(Y) ger ingen giltig korstabell. Minst en "
+"frekvens skulle behöva vara negativ."
 
 msgid "Frequencies"
 msgstr "Frekvenser"
 
 msgid "P(X=1)"
-msgstr ""
+msgstr "P(X=1)"
 
 msgid "P(Y=1)"
-msgstr ""
+msgstr "P(Y=1)"
 
 msgid "Phi coefficient"
-msgstr ""
+msgstr "Phi-koefficient"
 
 msgid "Odds ratio"
 msgstr "Oddskvot"
 
 msgid "Risk ratio"
-msgstr ""
+msgstr "Riskkvot"
 
 msgid "Risk difference"
-msgstr ""
+msgstr "Riskskillnad"
 
 msgid "Contingency coefficient %1$s is a measure of the relationship between two nominal variables. The rules of thumbs for interpreting the measure are:<ul><li>Weak: %1$s = 0.20 </li> <li>Moderate: %1$s = 0.30</li><li>Strong: %1$s = 0.40</li><li>Very Strong: %1$s = 0.70</li></ul>"
 msgstr ""
+"Kontingenskoefficienten %1$s är ett mått på sambandet mellan två nominala "
+"variabler. Vanliga riktlinjer för tolkningen är:<ul><li>Svagt: %1$s = 0,20 </"
+"li> <li>Måttligt: %1$s = 0,30</li><li>Starkt: %1$s = 0,40</li><li>Mycket "
+"starkt: %1$s = 0,70</li></ul>"
 
 msgid "- Odds ratio corresponds to the ratio of the odds of an event occuring in the experimental and control groups."
 msgstr ""
+"– Oddskvoten är kvoten mellan oddsen för en händelse i experimentgruppen och "
+"kontrollgruppen."
 
 msgid "- Risk ratio corresponds to the ratio of the risk of an event occuring in the experimental and control groups."
 msgstr ""
+"– Riskkvoten är kvoten mellan risken för en händelse i experimentgruppen och "
+"kontrollgruppen."
 
 msgid "- Risk difference corresponds to the difference in the risk of the event occuring between the experimental and control groups."
 msgstr ""
+"– Riskskillnaden är skillnaden mellan risken för en händelse i "
+"experimentgruppen och kontrollgruppen."
