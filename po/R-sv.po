@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspLearnStats 0.96.4.1\n"
 "POT-Creation-Date: 2026-12-26 04:43\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-30 22:48+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jasplearnstats-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Parent Distribution"
 msgstr ""
@@ -51,19 +54,19 @@ msgid "Coverage %%"
 msgstr ""
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Skattning"
 
 msgid "%s%% CI for Mean Difference"
-msgstr ""
+msgstr "%s %% KI för medelvärdesskillnaden"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "CI contains %s?"
 msgstr ""
@@ -81,7 +84,7 @@ msgid "Data plots"
 msgstr ""
 
 msgid "Dependent"
-msgstr ""
+msgstr "Beroende"
 
 msgid "Repetition %d"
 msgstr ""
@@ -99,7 +102,7 @@ msgid "Rep"
 msgstr ""
 
 msgid "Decision Tree"
-msgstr ""
+msgstr "Beslutsträd"
 
 msgid "Test choice"
 msgstr ""
@@ -123,7 +126,7 @@ msgid "Visual Explanation 4"
 msgstr ""
 
 msgid "Range"
-msgstr ""
+msgstr "Variationsbredd"
 
 msgid "Min"
 msgstr ""
@@ -141,10 +144,10 @@ msgid "3rd quartile"
 msgstr ""
 
 msgid "IQR"
-msgstr ""
+msgstr "Kvartilavstånd"
 
 msgid "Variance"
-msgstr ""
+msgstr "Varians"
 
 msgid "-3 SD"
 msgstr ""
@@ -165,13 +168,13 @@ msgid "+3 SD"
 msgstr ""
 
 msgid "Std. Dev."
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Mode"
-msgstr ""
+msgstr "Typvärde"
 
 msgid "Min: %.2f"
 msgstr ""
@@ -255,7 +258,7 @@ msgid "Test statistic"
 msgstr ""
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Simulation under H<sub>0</sub>"
 msgstr ""
@@ -264,7 +267,7 @@ msgid "Observed test statistics"
 msgstr ""
 
 msgid "Count"
-msgstr ""
+msgstr "Antal"
 
 msgid "Null dist."
 msgstr ""
@@ -282,7 +285,7 @@ msgid "Frequency Table"
 msgstr ""
 
 msgid "Percent"
-msgstr ""
+msgstr "Procent"
 
 msgid "Significant"
 msgstr ""
@@ -291,7 +294,7 @@ msgid "Not significant"
 msgstr ""
 
 msgid "Total"
-msgstr ""
+msgstr "Totalt"
 
 msgid "Simulation under H<sub>a</sub>"
 msgstr ""
@@ -318,7 +321,7 @@ msgid "Raincloud plot"
 msgstr ""
 
 msgid "Group"
-msgstr ""
+msgstr "Grupp"
 
 msgid "Control"
 msgstr ""
@@ -336,7 +339,7 @@ msgid "95%% CI"
 msgstr ""
 
 msgid "Cohen's d"
-msgstr ""
+msgstr "Cohens d"
 
 msgid "Cohen's U%1$s"
 msgstr ""
@@ -384,7 +387,7 @@ msgid "The specified phi, P(X), and P(Y) do not yield a valid contingency table.
 msgstr ""
 
 msgid "Frequencies"
-msgstr ""
+msgstr "Frekvenser"
 
 msgid "P(X=1)"
 msgstr ""
@@ -396,7 +399,7 @@ msgid "Phi coefficient"
 msgstr ""
 
 msgid "Odds ratio"
-msgstr ""
+msgstr "Oddskvot"
 
 msgid "Risk ratio"
 msgstr ""
