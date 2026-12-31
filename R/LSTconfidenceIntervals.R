@@ -81,10 +81,10 @@ LSTconfidenceIntervalsInternal <- function(jaspResults, dataset = NULL, options)
   if (!is.null(jaspContainer[["resultTable"]]))
     return()
 
-  resultTable <- createJaspTable(title = "Results Table")
+  resultTable <- createJaspTable(title = gettext("Results Table"))
   jaspContainer[["resultTable"]] <- resultTable
 
-  resultTable$addColumnInfo(name = "Repetitions", type = "integer")
+  resultTable$addColumnInfo(name = "Repetitions", title = gettext("Repetitions"), type = "integer")
   resultTable$addColumnInfo(name = "mu", type = "number", title="μ")
   resultTable$addColumnInfo(name = "sigma", title="σ", type = "number")
   resultTable$addColumnInfo(name = "n", type = "integer")
@@ -108,21 +108,21 @@ LSTconfidenceIntervalsInternal <- function(jaspResults, dataset = NULL, options)
   if (!is.null(jaspContainer[["treeTable"]]) || !options$tableTreePlot)
     return()
 
-  treeTable <- createJaspTable(title = "Confidence Interval Table", dependencies = "tableTreePlot")
+  treeTable <- createJaspTable(title = gettext("Confidence Interval Table"), dependencies = "tableTreePlot")
   jaspContainer[["containerTreePlot"]][["treeTable"]] <- treeTable
 
-  treeTable$addColumnInfo(name = "Repetition", type = "integer")
+  treeTable$addColumnInfo(name = "Repetition", title = gettext("Repetition"), type = "integer")
   treeTable$addColumnInfo(name = "mean", type = "number", title=gettext("Mean"))
-  treeTable$addColumnInfo(name = "n", title=gettext("Estimate"), type = "integer")
-  treeTable$addColumnInfo(name = "sd", type = "number")
+  treeTable$addColumnInfo(name = "n", title=gettext("Sample size"), type = "integer")
+  treeTable$addColumnInfo(name = "sd", title = gettext("Std. Dev."), type = "number")
 
-  thisOverTitle <- gettextf("%s%% CI for Mean Difference", options$confidenceIntervalInterval * 100)
+  thisOverTitle <- gettextf("%s%% CI for Mean", options$confidenceIntervalInterval * 100)
   treeTable$addColumnInfo(name="lower", type = "number", title = gettext("Lower"), overtitle = thisOverTitle)
   treeTable$addColumnInfo(name="upper", type = "number", title = gettext("Upper"), overtitle = thisOverTitle)
   treeTable$addColumnInfo(name = "successfulCI", type = "string", title=gettextf("CI contains %s?", "μ"))
 
   meanCI <- jaspContainer[["computedConfidenceIntervals"]][["object"]]
-  meanCI[["successfulCI"]] <- ifelse(meanCI[["successfulCI"]], "Yes", "No")
+  meanCI[["successfulCI"]] <- ifelse(meanCI[["successfulCI"]], gettext("Yes"), gettext("No"))
   meanCI <- meanCI[1:options$dataPlotShowN,]  # Show data only for CIs that are also plotted
 
   treeTable$showSpecifiedColumnsOnly <- TRUE

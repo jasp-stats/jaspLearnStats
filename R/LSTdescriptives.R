@@ -159,8 +159,8 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
     ggplot2::geom_label(mapping = ggplot2::aes(x = x, y = y, label = label), data = rangeLabelData, color = colors[4], size = 6) +
     ggplot2::geom_label(mapping = ggplot2::aes(x = x, y = y, label = label), data = minLabelData, color = colors[2], size = 6) +
     ggplot2::geom_label(mapping = ggplot2::aes(x = x, y = y, label = label), data = maxLabelData, color = colors[3], size = 6) +
-    ggplot2::scale_y_continuous(name = "Observation No.", breaks = yBreaks, limits = c(-1, 21)) +
-    ggplot2::scale_x_continuous(name = "Value", breaks = xBreaks, limits = range(xBreaks)) +
+    ggplot2::scale_y_continuous(name = gettext("Observation No."), breaks = yBreaks, limits = c(-1, 21)) +
+    ggplot2::scale_x_continuous(name = gettext("Value"), breaks = xBreaks, limits = range(xBreaks)) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
   return(plotObject)
@@ -196,8 +196,8 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
     ggplot2::geom_text(mapping = ggplot2::aes(x = x, y = y, label = label), data = twentyfivePercentLabels, size = 6) +
     ggplot2::geom_label(mapping = ggplot2::aes(x = x, y = y, label = label), data = labelData,
                         color = colors[c(6, 1, 5, 4)], size = 6) +
-    ggplot2::scale_y_continuous(name = "Observation No.", breaks = yBreaks, limits = c(-1, 21)) +
-    ggplot2::scale_x_continuous(name = "Value", breaks = xBreaks, limits = c(min(xBreaks), max(xBreaks) + 5)) +
+    ggplot2::scale_y_continuous(name = gettext("Observation No."), breaks = yBreaks, limits = c(-1, 21)) +
+    ggplot2::scale_x_continuous(name = gettext("Value"), breaks = xBreaks, limits = c(min(xBreaks), max(xBreaks) + 5)) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
   return(plotObject)
@@ -213,13 +213,13 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
     ggplot2::geom_point(size = 6, fill = "grey", color = "black", shape = 21) +
     ggplot2::geom_path(mapping = ggplot2::aes(x = x, y = y), data = meanLineData, size = 1, color = colors[3], alpha = .7) +
     ggplot2::geom_label(mapping = ggplot2::aes(x = x, y = y, label = label), data = labelDataMean, size = 6, color = colors[3]) +
-    ggplot2::scale_y_continuous(name = "Observation No.", breaks = yBreaks, limits = c(-1, 22)) +
+    ggplot2::scale_y_continuous(name = gettext("Observation No."), breaks = yBreaks, limits = c(-1, 22)) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
 
   plotObject2 <- plotObject1
   plotObject1 <- plotObject1 +
-    ggplot2::scale_x_continuous(name = "Value", breaks = xBreaks1, limits = range(xBreaks1))
+    ggplot2::scale_x_continuous(name = gettext("Value"), breaks = xBreaks1, limits = range(xBreaks1))
 
   for (i in seq_along(data$x)) {
     devLineData <- data.frame(x = c(data$x[i], meanPoint), y = rep(data$index[i], 2))
@@ -240,7 +240,7 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
   xBreaks2 <- jaspGraphs::getPrettyAxisBreaks(c(data$x, meanPoint + distancesSquared))
   plotObject2 <- plotObject2 +
     ggplot2::geom_path(mapping = ggplot2::aes(x = x, y = y), data = varLineData, size = 2, color = colors[6]) +
-    ggplot2::scale_x_continuous(name = "Value", breaks = xBreaks2, limits = range(xBreaks2))
+    ggplot2::scale_x_continuous(name = gettext("Value"), breaks = xBreaks2, limits = range(xBreaks2))
 
   if (plotVarLabel) {
     labelDataVar <- data.frame(x = meanPoint + var(data$x)/2, y = -1, label = gettext("Variance"))
@@ -288,8 +288,8 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
     ggplot2::geom_point(size = 6, fill = "grey", color = "black", shape = 21) +
     ggplot2::geom_path(mapping = ggplot2::aes(x = x, y = y), data = meanLineData, size = 1, color = colors[3], alpha = .7) +
     ggplot2::geom_label(mapping = ggplot2::aes(x = x, y = y, label = label), data = labelData, size = 6, color = colors[3]) +
-    ggplot2::scale_y_continuous(name = "Observation No.", breaks = yBreaks, limits = c(0, 21)) +
-    ggplot2::scale_x_continuous(name = "Value", breaks = xBreaks, limits = range(xBreaks)) +
+    ggplot2::scale_y_continuous(name = gettext("Observation No."), breaks = yBreaks, limits = c(0, 21)) +
+    ggplot2::scale_x_continuous(name = gettext("Value"), breaks = xBreaks, limits = range(xBreaks)) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
 
@@ -600,9 +600,9 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
 }
 
 .lstDescCreateHistogramOrBarplot <- function(jaspResults, options, data, ready, discrete, stats = c("ct", "spread", "none"), colors) {
-  title <- ifelse(discrete, "Barplot", "Histogram")
-  jaspResults[["descHistogramOrBarplot"]] <- createJaspContainer(gettext(title))
-  p <- createJaspPlot(title = gettext(title), width = 800, height = 700)
+  title <- ifelse(discrete, gettext("Barplot"), gettext("Histogram"))
+  jaspResults[["descHistogramOrBarplot"]] <- createJaspContainer(title)
+  p <- createJaspPlot(title = title, width = 800, height = 700)
   p$position <- 2
   p$dependOn(options = c("LSdescStatistics",
                          "lstDescDataType",
@@ -633,8 +633,8 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
       plotObject <- ggplot2::ggplot(data, ggplot2::aes(x = x)) + ggplot2::geom_bar(fill = "grey",
                                                                                    col = "black", size = .3)
       plotObject <- plotObject +
-        ggplot2::scale_y_continuous(name = "Counts", breaks = yBreaks, limits = yLimits) +
-        ggplot2::scale_x_continuous(name = "Observations", breaks = xBreaks, limits = xLimits) +
+        ggplot2::scale_y_continuous(name = gettext("Counts"), breaks = yBreaks, limits = yLimits) +
+        ggplot2::scale_x_continuous(name = gettext("Observations"), breaks = xBreaks, limits = xLimits) +
         jaspGraphs::geom_rangeframe() + jaspGraphs::themeJaspRaw()
     } else {
       displayDensity <- options[["LSdescHistCountOrDens"]] == "LSdescHistDens"
@@ -650,7 +650,7 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
       yBreaks <- jaspGraphs::getPrettyAxisBreaks(ggplot2::ggplot_build(plotObject)$data[[1]]$y)
       yLimits <- c(0, yMax)
       plotObject <- plotObject + ggplot2::scale_y_continuous(limits = yLimits, breaks = yBreaks) +
-        ggplot2::scale_x_continuous(name = "Observations", breaks = xBreaks, limits = xLimits)
+        ggplot2::scale_x_continuous(name = gettext("Observations"), breaks = xBreaks, limits = xLimits)
     }
     if (stats == "ct") {
       plotObject <- .drawMeanMedianOrModeLine(jaspResults, options, data, plotObject, yMax = yMax, xMax = max(xLimits),
@@ -729,7 +729,7 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
         modeLabelText <- ifelse(discrete, gettextf("Mode = %1$i \n (Count = %2$i)", mode, modeHeight),
 								gettextf("Mode = %1$.2f \n (Count = %2$i)", mode, modeHeight))
       } else {
-        firstMode <- ifelse(discrete, gettextf("Mode = {%i", mode[1]), gettextf("Mode = /n {%.2f", mode[1]))
+        firstMode <- ifelse(discrete, gettextf("Mode = {%i", mode[1]), gettextf("Mode = {%.2f", mode[1]))
         if (discrete) {
           otherModes <- sprintf(rep(", %i", length(mode) - 1), mode[2:length(mode)])
         } else {
@@ -816,7 +816,7 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
 
   p <- ggplot2::ggplot(data = data, ggplot2::aes(x = x)) +
     ggplot2::geom_dotplot(binaxis = 'x', stackdir = 'up', dotsize = dotsize, fill = "grey") +
-    ggplot2::scale_x_continuous(name = "Value", breaks = xBreaks, limits = xLimits) +
+    ggplot2::scale_x_continuous(name = gettext("Value"), breaks = xBreaks, limits = xLimits) +
     ggplot2::coord_fixed()
 
   if (rugs)
@@ -830,7 +830,7 @@ LSTdescriptivesInternal <- function(jaspResults, dataset, options, state = NULL)
   yMax <- ifelse(max(yBreaks) < (10 * dotWidth), (10 * dotWidth) + yStep*2, max(yBreaks) + yStep*2)
   yLimits <-  c(0, yMax)
 
-  p <- p + ggplot2::scale_y_continuous(name = "Counts", limits = yLimits, breaks = yBreaks, labels = yLabels) +
+  p <- p + ggplot2::scale_y_continuous(name = gettext("Counts"), limits = yLimits, breaks = yBreaks, labels = yLabels) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
 

@@ -27,7 +27,7 @@ LSTstandardErrorInternal <- function(jaspResults, dataset, options) {
     jaspResults[["seParentDistribution"]]$position <- 1 
   }
   if (options[["parentExplain"]]){
-    jaspResults[["seParentDistributionExplanation"]] <- createJaspHtml("This is the placeholder text for the Standard Error parent distribution explanation.", "p")
+    jaspResults[["seParentDistributionExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Standard Error parent distribution explanation."), "p")
     jaspResults[["seParentDistributionExplanation"]]$position <- 2
     jaspResults[["seParentDistributionExplanation"]]$dependOn("parentExplain")
   }
@@ -43,7 +43,7 @@ LSTstandardErrorInternal <- function(jaspResults, dataset, options) {
     jaspResults[["seSamples"]]$position <- 3
   }
   if (options[["samplesExplain"]]){
-    jaspResults[["seSamplesExplanation"]] <- createJaspHtml("This is the placeholder text for the Standard Error samples explanation.", "p")
+    jaspResults[["seSamplesExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Standard Error samples explanation."), "p")
     jaspResults[["seSamplesExplanation"]]$position <- 4
     jaspResults[["seSamplesExplanation"]]$dependOn("samplesExplain")
   }
@@ -54,7 +54,7 @@ LSTstandardErrorInternal <- function(jaspResults, dataset, options) {
     jaspResults[["seSamplingDistribution"]]$position <- 5
   }
   if (options[["samplingDistExplain"]]){
-    jaspResults[["seSamplingDistExplanation"]] <- createJaspHtml("This is the placeholder text for the Standard Error sampling dist. explanation.", "p")
+    jaspResults[["seSamplingDistExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Standard Error sampling dist. explanation."), "p")
     jaspResults[["seSamplingDistExplanation"]]$position <- 6
     jaspResults[["seSamplingDistExplanation"]]$dependOn("samplingDistExplain")
   }

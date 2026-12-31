@@ -30,7 +30,7 @@ LSTsampleVariabilityInternal <- function(jaspResults, dataset, options) {
         jaspResults[["cltParentDistribution"]]$position <- 1
       }
       if (options[["parentExplain"]]){
-        jaspResults[["svParentDistributionExplanation"]] <- createJaspHtml("This is the placeholder text for the Sample Variability infinite parent distribution explanation.", "p")
+        jaspResults[["svParentDistributionExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Sample Variability infinite parent distribution explanation."), "p")
         jaspResults[["svParentDistributionExplanation"]]$position <- 2
         jaspResults[["svParentDistributionExplanation"]]$dependOn("parentExplain")
       }
@@ -45,7 +45,7 @@ LSTsampleVariabilityInternal <- function(jaspResults, dataset, options) {
         jaspResults[["cltSamples"]]$position <- 3
       }
       if (options[["samplesExplain"]]){
-        jaspResults[["svSamplesExplanation"]] <- createJaspHtml("This is the placeholder text for the Standard Variability infinite samples explanation.", "p")
+        jaspResults[["svSamplesExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Standard Variability infinite samples explanation."), "p")
         jaspResults[["svSamplesExplanation"]]$position <- 4
         jaspResults[["svSamplesExplanation"]]$dependOn("samplesExplain")
       }
@@ -58,7 +58,7 @@ LSTsampleVariabilityInternal <- function(jaspResults, dataset, options) {
         jaspResults[["cltParentDistribution"]]$position <- 1
       }
       if (options[["parentExplain"]]){
-        jaspResults[["svParentDistributionExplanation"]] <- createJaspHtml("This is the placeholder text for the Sample Variability finite parent distribution explanation.", "p")
+        jaspResults[["svParentDistributionExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Sample Variability finite parent distribution explanation."), "p")
         jaspResults[["svParentDistributionExplanation"]]$position <- 2
         jaspResults[["svParentDistributionExplanation"]]$dependOn("parentExplain")
       }
@@ -69,7 +69,7 @@ LSTsampleVariabilityInternal <- function(jaspResults, dataset, options) {
         jaspResults[["cltSamples"]]$position <- 3
       }
       if (options[["samplesExplain"]]){
-        jaspResults[["svSamplesExplanation"]] <- createJaspHtml("This is the placeholder text for the Standard Variability finite samples explanation.", "p")
+        jaspResults[["svSamplesExplanation"]] <- createJaspHtml(gettext("This is the placeholder text for the Standard Variability finite samples explanation."), "p")
         jaspResults[["svSamplesExplanation"]]$position <- 4
         jaspResults[["svSamplesExplanation"]]$dependOn("samplesExplain")
       }
@@ -184,7 +184,7 @@ LSTsampleVariabilityInternal <- function(jaspResults, dataset, options) {
   yBreaks <- yLabels * dotWidth
   yStep <- yBreaks[2] - yBreaks[1]
   yLimits <-  c(min(yBreaks), max(yBreaks) + yStep)
-  plotObject <- plotObject + ggplot2::scale_y_continuous(name = "Count", limits = yLimits, breaks = yBreaks, labels = yLabels) +
+  plotObject <- plotObject + ggplot2::scale_y_continuous(name = gettext("Count"), limits = yLimits, breaks = yBreaks, labels = yLabels) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw()
   

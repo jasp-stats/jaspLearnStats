@@ -16,6 +16,10 @@
 
 # jaspLearnStats (development version)
 
+## Fixed
+- Localize learning-analysis plot and table presentation labels without changing graph node identifiers.
+
+
 
 
 ---

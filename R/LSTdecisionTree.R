@@ -131,7 +131,7 @@ LSTdecisionTreeInternal <- function(jaspResults, dataset = NULL, options) {
   # return error as workaround for QML bug
   if (pathID == "No Match") {
     plot <- createJaspPlot(title = gettext("Decision Tree"), width = 2000, height = 1200)
-    plot$setError("Not all required questions answered.")
+    plot$setError(gettext("Not all required questions answered."))
     jaspResults[["DecisionTree"]] <- plot
     return()
   }
@@ -198,10 +198,16 @@ LSTdecisionTreeInternal <- function(jaspResults, dataset = NULL, options) {
   testChoice <- tail(activeNodes, 1)
   labelDf <- data.frame(x = 1, y = 1, label = testChoice)
   
+  # Translate display labels only after graph/path computation and matching.
+  answerNodesDf$displayLabel <- vapply(answerNodesDf$label, .decisionTreeDisplayLabel, character(1))
+  testNodesDf$displayLabel <- vapply(testNodesDf$label, .decisionTreeDisplayLabel, character(1))
+  questionsDf$displayLabel <- vapply(questionsDf$label, .decisionTreeDisplayLabel, character(1))
+  labelDf$displayLabel <- vapply(labelDf$label, .decisionTreeDisplayLabel, character(1))
+
   # create test outcome plot
   plot1 <- createJaspPlot(title = gettext("Test choice"), width = 450, height = 150)
   plotObject <- ggplot2::ggplot() +
-    ggplot2::geom_label(data = labelDf, mapping = ggplot2::aes(x = x, y = y, label = label), size = 10, fill = "#8dc63f") +
+    ggplot2::geom_label(data = labelDf, mapping = ggplot2::aes(x = x, y = y, label = displayLabel), size = 10, fill = "#8dc63f") +
     ggplot2::theme_void()
   plot1$plotObject <- plotObject
   
@@ -217,9 +223,9 @@ LSTdecisionTreeInternal <- function(jaspResults, dataset = NULL, options) {
       ggplot2::scale_y_reverse() +
       ggplot2::geom_rect(data = nodesDf, mapping = ggplot2::aes(xmin = xmin, ymin = ymin,
                                                                 xmax = xmax, ymax = ymax, fill = active), color = "black") +
-      ggplot2::geom_text(data = answerNodesDf, mapping = ggplot2::aes(x = x, y = y, label = label), size = 8) +
-      ggplot2::geom_text(data = testNodesDf, mapping = ggplot2::aes(x = x, y = y, label = label), size = 5) +
-      ggplot2::geom_text(data = questionsDf, mapping = ggplot2::aes(x = x, y = y, label = label), size = 7, fontface = "bold") +
+      ggplot2::geom_text(data = answerNodesDf, mapping = ggplot2::aes(x = x, y = y, label = displayLabel), size = 8) +
+      ggplot2::geom_text(data = testNodesDf, mapping = ggplot2::aes(x = x, y = y, label = displayLabel), size = 5) +
+      ggplot2::geom_text(data = questionsDf, mapping = ggplot2::aes(x = x, y = y, label = displayLabel), size = 7, fontface = "bold") +
       ggplot2::geom_path(data = edgesDf, mapping = ggplot2::aes(x = x, y = y, group = id),
                          arrow = ggplot2::arrow(length = ggplot2::unit(0.3, "cm"), type = "closed"),
                          size = 1) +
@@ -289,3 +295,53 @@ LSTdecisionTreeInternal <- function(jaspResults, dataset = NULL, options) {
 }
 
 
+
+.decisionTreeDisplayLabel <- function(label) {
+  label <- sub("[0-9]+$", "", label)
+  return(switch(label,
+    "One" = gettext("One"),
+    "Two or more" = gettext("Two or more"),
+    "Continuous" = gettext("Continuous"),
+    "Categorical" = gettext("Categorical"),
+    "Both" = gettext("Both"),
+    "Two" = gettext("Two"),
+    "More than two" = gettext("More than two"),
+    "Same" = gettext("Same"),
+    "Different" = gettext("Different"),
+    "Pearson correlation \n or regression" = gettext("Pearson correlation \n or regression"),
+    "Dependent t-test" = gettext("Dependent t-test"),
+    "Independent t-test or \n Point-biserial correlation" = gettext("Independent t-test or \n Point-biserial correlation"),
+    "One-way repeated \n measures ANOVA" = gettext("One-way repeated \n measures ANOVA"),
+    "One-way independent \n ANOVA" = gettext("One-way independent \n ANOVA"),
+    "Multiple regression" = gettext("Multiple regression"),
+    "Factorial repeated \n measures ANOVA" = gettext("Factorial repeated \n measures ANOVA"),
+    "Independent factorial \n ANOVA / multiple \n regression" = gettext("Independent factorial \n ANOVA / multiple \n regression"),
+    "Factorial mixed ANOVA" = gettext("Factorial mixed ANOVA"),
+    "Multiple regression\n/ANCOVA" = gettext("Multiple regression\n/ANCOVA"),
+    "Logistic regression or \n biserial/point biserial \n correlation" = gettext("Logistic regression or \n biserial/point biserial \n correlation"),
+    "Pearson chi-square or \n likelihood ratio" = gettext("Pearson chi-square or \n likelihood ratio"),
+    "Logistic regression" = gettext("Logistic regression"),
+    "Loglinear analysis" = gettext("Loglinear analysis"),
+    "MANOVA" = gettext("MANOVA"),
+    "Factorial MANOVA" = gettext("Factorial MANOVA"),
+    "MANCOVA" = gettext("MANCOVA"),
+    "Bootstrap correlation/\nregression, Spearman \n correlation, Kendall's tau" = gettext("Bootstrap correlation/\nregression, Spearman \n correlation, Kendall's tau"),
+    "Bootstrapped t-test or \n Wilcoxon matched-pairs \n test" = gettext("Bootstrapped t-test or \n Wilcoxon matched-pairs \n test"),
+    "Bootstrapped t-test or \n Mann-Whitney Test" = gettext("Bootstrapped t-test or \n Mann-Whitney Test"),
+    "Bootstrapped ANOVA or\nFriedman's ANOVA" = gettext("Bootstrapped ANOVA or\nFriedman's ANOVA"),
+    "Robust ANOVA or \n Kruskal-Wallis test" = gettext("Robust ANOVA or \n Kruskal-Wallis test"),
+    "Bootstrapped multiple\nregression" = gettext("Bootstrapped multiple\nregression"),
+    "Robust factorial repeated\nmeasures ANOVA" = gettext("Robust factorial repeated\nmeasures ANOVA"),
+    "Robust independent \n factorial ANOVA/\n multiple regression" = gettext("Robust independent \n factorial ANOVA/\n multiple regression"),
+    "Robust factorial mixed\nANOVA" = gettext("Robust factorial mixed\nANOVA"),
+    "Robust ANCOVA/\nbootstrapped regression" = gettext("Robust ANCOVA/\nbootstrapped regression"),
+    "How many outcome \n variables?" = gettext("How many outcome \n variables?"),
+    "What type of outcome?" = gettext("What type of outcome?"),
+    "How many predictor variables?" = gettext("How many predictor variables?"),
+    "What type of predictor?" = gettext("What type of predictor?"),
+    "How many categories \n in predictor variable?" = gettext("How many categories \n in predictor variable?"),
+    "Same or different entities \n in categories of predictor?" = gettext("Same or different entities \n in categories of predictor?"),
+    "Parametric test" = gettext("Parametric test"),
+    "Non-parametric alternative" = gettext("Non-parametric alternative"),
+    label))
+}
