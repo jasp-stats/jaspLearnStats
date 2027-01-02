@@ -1,0 +1,1286 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: sv\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jasplearnstats-qml/sv/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-30 22:51+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgctxt "Description|"
+msgid "Learn Stats"
+msgstr "Lär dig statistik"
+
+msgctxt "Description|"
+msgid "Learn classical statistics with simple examples and supporting text"
+msgstr "Lär dig klassisk statistik med enkla exempel och förklarande texter"
+
+msgctxt "Description|"
+msgid "Normal Distribution"
+msgstr "Normalfördelning"
+
+msgctxt "Description|"
+msgid "Central Limit Theorem"
+msgstr "Centrala gränsvärdessatsen"
+
+msgctxt "Description|"
+msgid "Standard Error"
+msgstr "Medelfel"
+
+msgctxt "Description|"
+msgid "Descriptive Statistics"
+msgstr "Beskrivande statistik"
+
+msgctxt "Description|"
+msgid "Sample Variability"
+msgstr "Stickprovsvariation"
+
+msgctxt "Description|"
+msgid "P Values"
+msgstr "p-värden"
+
+msgctxt "Description|"
+msgid "Effect Sizes"
+msgstr "Effektstorlekar"
+
+msgctxt "LSeffectSizes|"
+msgid "Cohen's δ"
+msgstr "Cohens δ"
+
+msgctxt "LSeffectSizes|"
+msgid "Pearson correlation coefficient ρ"
+msgstr "Pearsons korrelationskoefficient ρ"
+
+msgctxt "LSeffectSizes|"
+msgid "Contingency coefficient φ"
+msgstr "Kontingenskoefficienten φ"
+
+msgctxt "LSeffectSizes|"
+msgid "Explanatory text"
+msgstr "Förklarande text"
+
+msgctxt "LSeffectSizes|"
+msgid "Simulate data"
+msgstr "Simulera data"
+
+msgctxt "LSeffectSizes|"
+msgid "No. observations"
+msgstr "Antal observationer"
+
+msgctxt "LSeffectSizes|"
+msgid "Advanced"
+msgstr "Avancerat"
+
+msgctxt "LSeffectSizes|"
+msgid "Cohen's U3"
+msgstr "Cohens U₃"
+
+msgctxt "LSeffectSizes|"
+msgid "Overlap"
+msgstr "Överlappning"
+
+msgctxt "LSeffectSizes|"
+msgid "Probability of superiority"
+msgstr "Sannolikhet för överlägsenhet"
+
+msgctxt "LSeffectSizes|"
+msgid "Number needed to treat"
+msgstr "Antal som behöver behandlas"
+
+msgctxt "LSeffectSizes|"
+msgid "Event rate"
+msgstr "Händelseandel"
+
+msgctxt "LSeffectSizes|"
+msgid "Shared variance (R²)"
+msgstr "Gemensam varians (R²)"
+
+msgctxt "LSeffectSizes|"
+msgid "Combine population and simulation"
+msgstr "Kombinera population och simulering"
+
+msgctxt "LSeffectSizes|"
+msgid "Raincloud plot"
+msgstr "Regnmolnsdiagram"
+
+msgctxt "LSeffectSizes|"
+msgid "Show regression line"
+msgstr "Visa regressionslinje"
+
+msgctxt "LSeffectSizes|"
+msgid "Show as mosiac plot"
+msgstr "Visa som mosaikdiagram"
+
+msgctxt "LSeffectSizes|"
+msgid "Show proportions"
+msgstr "Visa andelar"
+
+msgctxt "LSeffectSizes|"
+msgid "Specify populational characteristics"
+msgstr "Ange populationens egenskaper"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Normal"
+msgstr "Normalfördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Uniform"
+msgstr "Likformig fördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Skewed"
+msgstr "Skev fördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Show parent distribution"
+msgstr "Visa populationsfördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Show explanatory text"
+msgstr "Visa förklarande text"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Range"
+msgstr "Spann"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Left"
+msgstr "Vänster"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Right"
+msgstr "Höger"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Low skew"
+msgstr "Liten skevhet"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Medium skew"
+msgstr "Måttlig skevhet"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "High skew"
+msgstr "Stor skevhet"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Number of observations per sample"
+msgstr "Antal observationer per stickprov"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Number of total samples"
+msgstr "Totalt antal stickprov"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Show samples"
+msgstr "Visa stickprov"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Show rug marks"
+msgstr "Visa observationsstreck"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Set seed"
+msgstr "Ange slumptalsfrö"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "First"
+msgstr "Första"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Last"
+msgstr "Sista"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "All"
+msgstr "Alla"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "From"
+msgstr "Från"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "To"
+msgstr "Till"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Show sampling distribution"
+msgstr "Visa stickprovsfördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Superimpose normal distribution"
+msgstr "Lägg normalfördelning ovanpå"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Color palette"
+msgstr "Färgpalett"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Colorblind"
+msgstr "Färgblindhetsanpassad"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Colorblind Alt."
+msgstr "Färgblindhetsanpassad, alternativ"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Viridis"
+msgstr "Viridis"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "ggplot2"
+msgstr "ggplot2"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Gray"
+msgstr "Grå"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Bin width type"
+msgstr "Metod för klassbredd"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Sturges"
+msgstr "Sturges"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Scott"
+msgstr "Scott"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Doane"
+msgstr "Doane"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Freedman-Diaconis"
+msgstr "Freedman–Diaconis"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Manual"
+msgstr "Manuell"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Number of bins"
+msgstr "Antal klasser"
+
+msgctxt "LSTdescriptives|"
+msgid "Data options"
+msgstr "Dataalternativ"
+
+msgctxt "LSTdescriptives|"
+msgid "Enter sequence"
+msgstr "Ange följd"
+
+msgctxt "LSTdescriptives|"
+msgid "Select variable"
+msgstr "Välj variabel"
+
+msgctxt "LSTdescriptives|"
+msgid "Sample size"
+msgstr "Stickprovsstorlek"
+
+msgctxt "LSTdescriptives|"
+msgid "Set seed"
+msgstr "Ange slumptalsfrö"
+
+msgctxt "LSTdescriptives|"
+msgid "Discrete"
+msgstr "Diskret"
+
+msgctxt "LSTdescriptives|"
+msgid "Continuous"
+msgstr "Kontinuerlig"
+
+msgctxt "LSTdescriptives|"
+msgid "Distribution"
+msgstr "Fördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Binomial distribution"
+msgstr "Binomialfördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Poisson distribution"
+msgstr "Poissonfördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Skewed normal distribution"
+msgstr "Skev normalfördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Uniform distribution"
+msgstr "Likformig fördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Normal distribution"
+msgstr "Normalfördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Available"
+msgstr "Tillgängliga"
+
+msgctxt "LSTdescriptives|"
+msgid "Selected"
+msgstr "Valda"
+
+msgctxt "LSTdescriptives|"
+msgid "Show explanation"
+msgstr "Visa förklaring"
+
+msgctxt "LSTdescriptives|"
+msgid "Range"
+msgstr "Variationsbredd"
+
+msgctxt "LSTdescriptives|"
+msgid "Quartiles"
+msgstr "Kvartiler"
+
+msgctxt "LSTdescriptives|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "LSTdescriptives|"
+msgid "Histogram / Barplot"
+msgstr "Histogram/stapeldiagram"
+
+msgctxt "LSTdescriptives|"
+msgid "Show counts"
+msgstr "Visa antal"
+
+msgctxt "LSTdescriptives|"
+msgid "Display rug marks"
+msgstr "Visa observationsstreck"
+
+msgctxt "LSTdescriptives|"
+msgid "Dot plot"
+msgstr "Punktdiagram"
+
+msgctxt "LSTdescriptives|"
+msgid "Color palette"
+msgstr "Färgpalett"
+
+msgctxt "LSTdescriptives|"
+msgid "Colorblind"
+msgstr "Färgblindhetsanpassad"
+
+msgctxt "LSTdescriptives|"
+msgid "Colorblind Alt."
+msgstr "Färgblindhetsanpassad, alternativ"
+
+msgctxt "LSTdescriptives|"
+msgid "Viridis"
+msgstr "Viridis"
+
+msgctxt "LSTdescriptives|"
+msgid "ggplot2"
+msgstr "ggplot2"
+
+msgctxt "LSTdescriptives|"
+msgid "Gray"
+msgstr "Grå"
+
+msgctxt "LSTsampleVariability|"
+msgid "Parent Distribution"
+msgstr "Populationsfördelning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Infinite"
+msgstr "Oändlig"
+
+msgctxt "LSTsampleVariability|"
+msgid "Finite"
+msgstr "Ändlig"
+
+msgctxt "LSTsampleVariability|"
+msgid "Size"
+msgstr "Storlek"
+
+msgctxt "LSTsampleVariability|"
+msgid "Normal"
+msgstr "Normalfördelning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Uniform"
+msgstr "Likformig fördelning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Skewed"
+msgstr "Skev fördelning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Binomial"
+msgstr "Binomialfördelning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Show parent distribution"
+msgstr "Visa populationsfördelning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Show explanatory text"
+msgstr "Visa förklarande text"
+
+msgctxt "LSTsampleVariability|"
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgctxt "LSTsampleVariability|"
+msgid "Range"
+msgstr "Spann"
+
+msgctxt "LSTsampleVariability|"
+msgid "Left"
+msgstr "Vänster"
+
+msgctxt "LSTsampleVariability|"
+msgid "Right"
+msgstr "Höger"
+
+msgctxt "LSTsampleVariability|"
+msgid "Low skew"
+msgstr "Liten skevhet"
+
+msgctxt "LSTsampleVariability|"
+msgid "Medium skew"
+msgstr "Måttlig skevhet"
+
+msgctxt "LSTsampleVariability|"
+msgid "High skew"
+msgstr "Stor skevhet"
+
+msgctxt "LSTsampleVariability|"
+msgid "Probability"
+msgstr "Sannolikhet"
+
+msgctxt "LSTsampleVariability|"
+msgid "Sample Options"
+msgstr "Stickprovsalternativ"
+
+msgctxt "LSTsampleVariability|"
+msgid "Number of observations per sample"
+msgstr "Antal observationer per stickprov"
+
+msgctxt "LSTsampleVariability|"
+msgid "Number of total samples"
+msgstr "Totalt antal stickprov"
+
+msgctxt "LSTsampleVariability|"
+msgid "Show samples"
+msgstr "Visa stickprov"
+
+msgctxt "LSTsampleVariability|"
+msgid "Show rug marks"
+msgstr "Visa observationsstreck"
+
+msgctxt "LSTsampleVariability|"
+msgid "Set seed"
+msgstr "Ange slumptalsfrö"
+
+msgctxt "LSTsampleVariability|"
+msgid "First"
+msgstr "Första"
+
+msgctxt "LSTsampleVariability|"
+msgid "Last"
+msgstr "Sista"
+
+msgctxt "LSTsampleVariability|"
+msgid "All"
+msgstr "Alla"
+
+msgctxt "LSTsampleVariability|"
+msgid "From"
+msgstr "Från"
+
+msgctxt "LSTsampleVariability|"
+msgid "Plot Options"
+msgstr "Diagramalternativ"
+
+msgctxt "LSTsampleVariability|"
+msgid "Color palette"
+msgstr "Färgpalett"
+
+msgctxt "LSTsampleVariability|"
+msgid "Colorblind"
+msgstr "Färgblindhetsanpassad"
+
+msgctxt "LSTsampleVariability|"
+msgid "Colorblind Alt."
+msgstr "Färgblindhetsanpassad, alternativ"
+
+msgctxt "LSTsampleVariability|"
+msgid "Viridis"
+msgstr "Viridis"
+
+msgctxt "LSTsampleVariability|"
+msgid "ggplot2"
+msgstr "ggplot2"
+
+msgctxt "LSTsampleVariability|"
+msgid "Gray"
+msgstr "Grå"
+
+msgctxt "LSTsampleVariability|"
+msgid "Bin width type"
+msgstr "Metod för klassbredd"
+
+msgctxt "LSTsampleVariability|"
+msgid "Sturges"
+msgstr "Sturges"
+
+msgctxt "LSTsampleVariability|"
+msgid "Scott"
+msgstr "Scott"
+
+msgctxt "LSTsampleVariability|"
+msgid "Doane"
+msgstr "Doane"
+
+msgctxt "LSTsampleVariability|"
+msgid "Freedman-Diaconis"
+msgstr "Freedman–Diaconis"
+
+msgctxt "LSTsampleVariability|"
+msgid "Manual"
+msgstr "Manuell"
+
+msgctxt "LSTsampleVariability|"
+msgid "Number of bins"
+msgstr "Antal klasser"
+
+msgctxt "LSTstandardError|"
+msgid "Parent Distribution"
+msgstr "Populationsfördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Normal"
+msgstr "Normalfördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Uniform"
+msgstr "Likformig fördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Skewed"
+msgstr "Skev fördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Show parent distribution"
+msgstr "Visa populationsfördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Show explanatory text"
+msgstr "Visa förklarande text"
+
+msgctxt "LSTstandardError|"
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgctxt "LSTstandardError|"
+msgid "Range"
+msgstr "Spann"
+
+msgctxt "LSTstandardError|"
+msgid "Left"
+msgstr "Vänster"
+
+msgctxt "LSTstandardError|"
+msgid "Right"
+msgstr "Höger"
+
+msgctxt "LSTstandardError|"
+msgid "Low skew"
+msgstr "Liten skevhet"
+
+msgctxt "LSTstandardError|"
+msgid "Medium skew"
+msgstr "Måttlig skevhet"
+
+msgctxt "LSTstandardError|"
+msgid "High skew"
+msgstr "Stor skevhet"
+
+msgctxt "LSTstandardError|"
+msgid "Number of observations per sample"
+msgstr "Antal observationer per stickprov"
+
+msgctxt "LSTstandardError|"
+msgid "Number of total samples"
+msgstr "Totalt antal stickprov"
+
+msgctxt "LSTstandardError|"
+msgid "Show samples"
+msgstr "Visa stickprov"
+
+msgctxt "LSTstandardError|"
+msgid "Show rug marks"
+msgstr "Visa observationsstreck"
+
+msgctxt "LSTstandardError|"
+msgid "Set seed"
+msgstr "Ange slumptalsfrö"
+
+msgctxt "LSTstandardError|"
+msgid "First"
+msgstr "Första"
+
+msgctxt "LSTstandardError|"
+msgid "Last"
+msgstr "Sista"
+
+msgctxt "LSTstandardError|"
+msgid "All"
+msgstr "Alla"
+
+msgctxt "LSTstandardError|"
+msgid "From"
+msgstr "Från"
+
+msgctxt "LSTstandardError|"
+msgid "Show sampling distribution"
+msgstr "Visa stickprovsfördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Superimpose normal distribution"
+msgstr "Lägg normalfördelning ovanpå"
+
+msgctxt "LSTstandardError|"
+msgid "Plot Options"
+msgstr "Diagramalternativ"
+
+msgctxt "LSTstandardError|"
+msgid "Color palette"
+msgstr "Färgpalett"
+
+msgctxt "LSTstandardError|"
+msgid "Colorblind"
+msgstr "Färgblindhetsanpassad"
+
+msgctxt "LSTstandardError|"
+msgid "Colorblind Alt."
+msgstr "Färgblindhetsanpassad, alternativ"
+
+msgctxt "LSTstandardError|"
+msgid "Viridis"
+msgstr "Viridis"
+
+msgctxt "LSTstandardError|"
+msgid "ggplot2"
+msgstr "ggplot2"
+
+msgctxt "LSTstandardError|"
+msgid "Gray"
+msgstr "Grå"
+
+msgctxt "LSTstandardError|"
+msgid "Bin width type"
+msgstr "Metod för klassbredd"
+
+msgctxt "LSTstandardError|"
+msgid "Sturges"
+msgstr "Sturges"
+
+msgctxt "LSTstandardError|"
+msgid "Scott"
+msgstr "Scott"
+
+msgctxt "LSTstandardError|"
+msgid "Doane"
+msgstr "Doane"
+
+msgctxt "LSTstandardError|"
+msgid "Freedman-Diaconis"
+msgstr "Freedman–Diaconis"
+
+msgctxt "LSTstandardError|"
+msgid "Manual"
+msgstr "Manuell"
+
+msgctxt "LSTstandardError|"
+msgid "Number of bins"
+msgstr "Antal klasser"
+
+msgctxt "Description|"
+msgid "Confidence Intervals"
+msgstr "Konfidensintervall"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "μ"
+msgstr "μ"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "σ"
+msgstr "σ"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Sample size (n)"
+msgstr "Stickprovsstorlek (n)"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Confidence level"
+msgstr "Konfidensnivå"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Repetitions"
+msgstr "Upprepningar"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Show last"
+msgstr "Visa senaste"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "<b>- 10</b>"
+msgstr "<b>- 10</b>"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "<b>- 1</b>"
+msgstr "<b>- 1</b>"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "<b>+ 1</b>"
+msgstr "<b>+ 1</b>"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "<b>+ 10</b>"
+msgstr "<b>+ 10</b>"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Tree plot"
+msgstr "Intervalldiagram"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Display table"
+msgstr "Visa tabell"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Fix x-axis from "
+msgstr "Lås x-axeln från "
+
+msgctxt "LSTconfidenceIntervals|"
+msgid " to "
+msgstr " till "
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Data distribution plots"
+msgstr "Diagram över datafördelning"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Convergence plot"
+msgstr "Konvergensdiagram"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Zoom in with margin"
+msgstr "Zooma in med marginal"
+
+msgctxt "LSTPValues|"
+msgid "Theoretical distribution"
+msgstr "Teoretisk fördelning"
+
+msgctxt "LSTPValues|"
+msgid "Normal"
+msgstr "Normalfördelning"
+
+msgctxt "LSTPValues|"
+msgid "T distribution"
+msgstr "t-fördelning"
+
+msgctxt "LSTPValues|"
+msgid "df"
+msgstr "df"
+
+msgctxt "LSTPValues|"
+msgid "Test settings"
+msgstr "Testinställningar"
+
+msgctxt "LSTPValues|"
+msgid "Type-I error rate α"
+msgstr "Sannolikhet för typ I-fel α"
+
+msgctxt "LSTPValues|"
+msgid "Alt. hypothesis"
+msgstr "Alternativhypotes"
+
+msgctxt "LSTPValues|"
+msgid "Two sided"
+msgstr "Tvåsidig"
+
+msgctxt "LSTPValues|"
+msgid "Greater"
+msgstr "Större än"
+
+msgctxt "LSTPValues|"
+msgid "Less"
+msgstr "Mindre än"
+
+msgctxt "LSTPValues|"
+msgid "Plot theoretical distribution"
+msgstr "Rita teoretisk fördelning"
+
+msgctxt "LSTPValues|"
+msgid "Highlight critical region"
+msgstr "Markera kritiskt område"
+
+msgctxt "LSTPValues|"
+msgid "Highlight specified test statistic"
+msgstr "Markera angiven teststorhet"
+
+msgctxt "LSTPValues|"
+msgid "Specify test statistic"
+msgstr "Ange teststorhet"
+
+msgctxt "LSTPValues|"
+msgid "Specify p-value"
+msgstr "Ange p-värde"
+
+msgctxt "LSTPValues|"
+msgid "Simulation under the null hypothesis"
+msgstr "Simulering under nollhypotesen"
+
+msgctxt "LSTPValues|"
+msgid "Simulation"
+msgstr "Simulering"
+
+msgctxt "LSTPValues|"
+msgid "Number of studies to simulate"
+msgstr "Antal studier att simulera"
+
+msgctxt "LSTPValues|"
+msgid "Simulate"
+msgstr "Simulera"
+
+msgctxt "LSTPValues|"
+msgid "Reset"
+msgstr "Återställ"
+
+msgctxt "LSTPValues|"
+msgid "Output"
+msgstr "Utdata"
+
+msgctxt "LSTPValues|"
+msgid "Plot test statistics"
+msgstr "Rita teststorheter"
+
+msgctxt "LSTPValues|"
+msgid "Overlay theoretical distribution"
+msgstr "Lägg teoretisk fördelning ovanpå"
+
+msgctxt "LSTPValues|"
+msgid "Plot p-values"
+msgstr "Rita p-värden"
+
+msgctxt "LSTPValues|"
+msgid "Overlay uniform distribution"
+msgstr "Lägg likformig fördelning ovanpå"
+
+msgctxt "LSTPValues|"
+msgid "Frequency table"
+msgstr "Frekvenstabell"
+
+msgctxt "LSTPValues|"
+msgid "Simulation under the alternative hypothesis"
+msgstr "Simulering under alternativhypotesen"
+
+msgctxt "LSTPValues|"
+msgid "Specify alternative sampling distribution"
+msgstr "Ange alternativ stickprovsfördelning"
+
+msgctxt "LSTPValues|"
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgctxt "LSTPValues|"
+msgid "Non-centrality"
+msgstr "Icke-centralitet"
+
+msgctxt "LSTPValues|"
+msgid "Overlay theoretical null distribution"
+msgstr "Lägg teoretisk nollfördelning ovanpå"
+
+msgctxt "LSTPValues|"
+msgid "Overlay theoretical alternative distribution"
+msgstr "Lägg teoretisk alternativfördelning ovanpå"
+
+msgctxt "LSTPValues|"
+msgid "Options"
+msgstr "Alternativ"
+
+msgctxt "LSTPValues|"
+msgid "Introductory text"
+msgstr "Inledande text"
+
+msgctxt "Description|"
+msgid "Statistical Test Decision Tree"
+msgstr "Beslutsträd för val av statistiskt test"
+
+msgctxt "LSTdecisionTree|"
+msgid "How many outcome variables?"
+msgstr "Hur många utfallsvariabler?"
+
+msgctxt "LSTdecisionTree|"
+msgid "One"
+msgstr "En"
+
+msgctxt "LSTdecisionTree|"
+msgid "Two or more"
+msgstr "Två eller fler"
+
+msgctxt "LSTdecisionTree|"
+msgid "What type of outcome?"
+msgstr "Vilken typ av utfallsvariabel?"
+
+msgctxt "LSTdecisionTree|"
+msgid "Continuous"
+msgstr "Kontinuerlig"
+
+msgctxt "LSTdecisionTree|"
+msgid "Categorical"
+msgstr "Kategorisk"
+
+msgctxt "LSTdecisionTree|"
+msgid "How many predictor variables?"
+msgstr "Hur många prediktorvariabler?"
+
+msgctxt "LSTdecisionTree|"
+msgid "What type of predictor?"
+msgstr "Vilken typ av prediktor?"
+
+msgctxt "LSTdecisionTree|"
+msgid "Both"
+msgstr "Båda"
+
+msgctxt "LSTdecisionTree|"
+msgid "How many categories in predictor variable?"
+msgstr "Hur många kategorier har prediktorvariabeln?"
+
+msgctxt "LSTdecisionTree|"
+msgid "Two"
+msgstr "Två"
+
+msgctxt "LSTdecisionTree|"
+msgid "More than two"
+msgstr "Fler än två"
+
+msgctxt "LSTdecisionTree|"
+msgid "Same or different entities in categories of predictor?"
+msgstr "Ingår samma eller olika enheter i prediktorns kategorier?"
+
+msgctxt "LSTdecisionTree|"
+msgid "Same"
+msgstr "Samma"
+
+msgctxt "LSTdecisionTree|"
+msgid "Different"
+msgstr "Olika"
+
+msgctxt "LSTdecisionTree|"
+msgid "Are the assumptions for a parametric test met?"
+msgstr "Är förutsättningarna för ett parametriskt test uppfyllda?"
+
+msgctxt "LSTdecisionTree|"
+msgid "Assumptions met"
+msgstr "Förutsättningarna är uppfyllda"
+
+msgctxt "LSTdecisionTree|"
+msgid "Assumptions not met"
+msgstr "Förutsättningarna är inte uppfyllda"
+
+msgctxt "LSTdecisionTree|"
+msgid "Show full decision tree"
+msgstr "Visa hela beslutsträdet"
+
+msgctxt "Description|"
+msgid "Binomial Distribution"
+msgstr "Binomialfördelning"
+
+msgctxt "LSeffectSizes|"
+msgid "Effect size"
+msgstr "Effektstorlek"
+
+msgctxt "LSeffectSizes|"
+msgid "Additional statistics"
+msgstr "Ytterligare statistik"
+
+msgctxt "LSeffectSizes|"
+msgid "Odds ratio"
+msgstr "Oddskvot"
+
+msgctxt "LSeffectSizes|"
+msgid "Risk ratio"
+msgstr "Riskkvot"
+
+msgctxt "LSeffectSizes|"
+msgid "Risk difference"
+msgstr "Riskskillnad"
+
+msgctxt "LSeffectSizes|"
+msgid "Plot options"
+msgstr "Diagramalternativ"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Parent distribution"
+msgstr "Populationsfördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Std. dev."
+msgstr "Standardavvikelse"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Skew direction"
+msgstr "Skevhetens riktning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Skew intensity"
+msgstr "Skevhetens grad"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Sample options"
+msgstr "Stickprovsalternativ"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Sampling distribution options"
+msgstr "Alternativ för stickprovsfördelning"
+
+msgctxt "LSTcentralLimitTheorem|"
+msgid "Plot options"
+msgstr "Diagramalternativ"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Show samples"
+msgstr "Visa stickprov"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "First"
+msgstr "Första"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Last"
+msgstr "Sista"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "Range"
+msgstr "Intervall"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "All"
+msgstr "Alla"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "From"
+msgstr "Från"
+
+msgctxt "LSTconfidenceIntervals|"
+msgid "To"
+msgstr "Till"
+
+msgctxt "LSTdescriptives|"
+msgid "Data input type"
+msgstr "Indatatyp"
+
+msgctxt "LSTdescriptives|"
+msgid "Random sample"
+msgstr "Slumpmässigt stickprov"
+
+msgctxt "LSTdescriptives|"
+msgid "Distribution type"
+msgstr "Fördelningstyp"
+
+msgctxt "LSTdescriptives|"
+msgid "Comma-separated sequence of observations"
+msgstr "Kommaseparerad följd av observationer"
+
+msgctxt "LSTdescriptives|"
+msgid "Statistics to display"
+msgstr "Statistik att visa"
+
+msgctxt "LSTdescriptives|"
+msgid "Central tendency measures"
+msgstr "Lägesmått"
+
+msgctxt "LSTdescriptives|"
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgctxt "LSTdescriptives|"
+msgid "Median"
+msgstr "Median"
+
+msgctxt "LSTdescriptives|"
+msgid "Mode"
+msgstr "Typvärde"
+
+msgctxt "LSTdescriptives|"
+msgid "All"
+msgstr "Alla"
+
+msgctxt "LSTdescriptives|"
+msgid "Spread measures"
+msgstr "Spridningsmått"
+
+msgctxt "LSTdescriptives|"
+msgid "Std. dev."
+msgstr "Standardavvikelse"
+
+msgctxt "LSTdescriptives|"
+msgid "None"
+msgstr "Inga"
+
+msgctxt "LSTdescriptives|"
+msgid "Show density (histogram only)"
+msgstr "Visa täthet (endast histogram)"
+
+msgctxt "LSTdescriptives|"
+msgid "Histogram bin width type"
+msgstr "Metod för histogrammets klassbredd"
+
+msgctxt "LSTdescriptives|"
+msgid "Sturges"
+msgstr "Sturges"
+
+msgctxt "LSTdescriptives|"
+msgid "Scott"
+msgstr "Scott"
+
+msgctxt "LSTdescriptives|"
+msgid "Doane"
+msgstr "Doane"
+
+msgctxt "LSTdescriptives|"
+msgid "Freedman-Diaconis"
+msgstr "Freedman–Diaconis"
+
+msgctxt "LSTdescriptives|"
+msgid "Manual"
+msgstr "Manuell"
+
+msgctxt "LSTdescriptives|"
+msgid "Number of bins"
+msgstr "Antal klasser"
+
+msgctxt "LSTdescriptives|"
+msgid "Distribution options"
+msgstr "Fördelningsalternativ"
+
+msgctxt "LSTdescriptives|"
+msgid "Binomial distribution parameters"
+msgstr "Binomialfördelningens parametrar"
+
+msgctxt "LSTdescriptives|"
+msgid "Probability of success (p)"
+msgstr "Sannolikhet för lyckat utfall (p)"
+
+msgctxt "LSTdescriptives|"
+msgid "Poisson distribution parameters"
+msgstr "Poissonfördelningens parametrar"
+
+msgctxt "LSTdescriptives|"
+msgid "Rate (λ)"
+msgstr "Intensitet (λ)"
+
+msgctxt "LSTdescriptives|"
+msgid "Skewed normal distribution parameters"
+msgstr "Den skeva normalfördelningens parametrar"
+
+msgctxt "LSTdescriptives|"
+msgid "Location (ξ)"
+msgstr "Läge (ξ)"
+
+msgctxt "LSTdescriptives|"
+msgid "Scale (ω)"
+msgstr "Skala (ω)"
+
+msgctxt "LSTdescriptives|"
+msgid "Shape (α)"
+msgstr "Form (α)"
+
+msgctxt "LSTdescriptives|"
+msgid "Uniform distribution parameters"
+msgstr "Den likformiga fördelningens parametrar"
+
+msgctxt "LSTdescriptives|"
+msgid "Lower bound"
+msgstr "Nedre gräns"
+
+msgctxt "LSTdescriptives|"
+msgid "Upper bound"
+msgstr "Övre gräns"
+
+msgctxt "LSTdescriptives|"
+msgid "Normal distribution parameters"
+msgstr "Normalfördelningens parametrar"
+
+msgctxt "LSTdescriptives|"
+msgid "Mean (μ)"
+msgstr "Medelvärde (μ)"
+
+msgctxt "LSTdescriptives|"
+msgid "Std. dev. (σ)"
+msgstr "Standardavvikelse (σ)"
+
+msgctxt "LSTsampleVariability|"
+msgid "Parent distribution size"
+msgstr "Populationsstorlek"
+
+msgctxt "LSTsampleVariability|"
+msgid "Parent distribution shape"
+msgstr "Populationsfördelningens form"
+
+msgctxt "LSTsampleVariability|"
+msgid "Std. dev."
+msgstr "Standardavvikelse"
+
+msgctxt "LSTsampleVariability|"
+msgid "Skew direction"
+msgstr "Skevhetens riktning"
+
+msgctxt "LSTsampleVariability|"
+msgid "Skew intensity"
+msgstr "Skevhetens grad"
+
+msgctxt "LSTsampleVariability|"
+msgid "to"
+msgstr "till"
+
+msgctxt "LSTstandardError|"
+msgid "Parent distribution"
+msgstr "Populationsfördelning"
+
+msgctxt "LSTstandardError|"
+msgid "Std. dev."
+msgstr "Standardavvikelse"
+
+msgctxt "LSTstandardError|"
+msgid "Skew direction"
+msgstr "Skevhetens riktning"
+
+msgctxt "LSTstandardError|"
+msgid "Skew intensity"
+msgstr "Skevhetens grad"
+
+msgctxt "LSTstandardError|"
+msgid "Sample options"
+msgstr "Stickprovsalternativ"
+
+msgctxt "LSTstandardError|"
+msgid "to"
+msgstr "till"
+
+msgctxt "LSTstandardError|"
+msgid "Sampling distribution options"
+msgstr "Alternativ för stickprovsfördelning"
+
+msgctxt "LSTdescriptives|"
+msgid "Number of trials (n)"
+msgstr "Antal försök (n)"
