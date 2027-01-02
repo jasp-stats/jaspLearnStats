@@ -26,7 +26,7 @@ LSTcentralLimitTheoremInternal <- function(jaspResults, dataset, options) {
     jaspResults[["cltParentDistribution"]]$position <- 1
   }
   if (options[["parentExplain"]]){
-    jaspResults[["cltParentDistributionExplanation"]] <- createJaspHtml("Placeholder")
+    jaspResults[["cltParentDistributionExplanation"]] <- createJaspHtml(gettext("Placeholder"))
     jaspResults[["cltParentDistributionExplanation"]]$position <- 2
     jaspResults[["cltParentDistributionExplanation"]]$dependOn("parentExplain")
   }
@@ -41,7 +41,7 @@ LSTcentralLimitTheoremInternal <- function(jaspResults, dataset, options) {
     jaspResults[["cltSamples"]]$position <- 3
   }
   if (options[["samplesExplain"]]){
-    jaspResults[["cltSamplesExplanation"]] <- createJaspHtml("Placeholder")
+    jaspResults[["cltSamplesExplanation"]] <- createJaspHtml(gettext("Placeholder"))
     jaspResults[["cltSamplesExplanation"]]$position <- 4
     jaspResults[["cltSamplesExplanation"]]$dependOn("samplesExplain")
   }
@@ -51,7 +51,7 @@ LSTcentralLimitTheoremInternal <- function(jaspResults, dataset, options) {
     jaspResults[["cltSamplingDistribution"]]$position <- 5
   }
   if (options[["samplingDistExplain"]]){
-    jaspResults[["cltSamplingDistExplanation"]] <- createJaspHtml("Placeholder")
+    jaspResults[["cltSamplingDistExplanation"]] <- createJaspHtml(gettext("Placeholder"))
     jaspResults[["cltSamplingDistExplanation"]]$position <- 6
     jaspResults[["cltSamplingDistExplanation"]]$dependOn("samplingDistExplain")
   }
@@ -236,7 +236,7 @@ LSTcentralLimitTheoremInternal <- function(jaspResults, dataset, options) {
         samplePlot <- samplePlot + ggplot2::geom_rug()
     }
     samplePlot <- samplePlot +
-      ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits, name = "Count") +
+      ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits, name = gettext("Count")) +
       ggplot2::scale_x_continuous(breaks = xBreaks, limits = xLimits, name = "") +
       ggplot2::ggtitle(gettextf("Sample Nr. %i", visibleSamples[i])) +
       jaspGraphs::themeJaspRaw() +
@@ -367,7 +367,7 @@ LSTcentralLimitTheoremInternal <- function(jaspResults, dataset, options) {
   meanLabelData <- data.frame(x = meanLabelxPos, y = meanLabelyPos, label = gettextf("Mean: %.2f", meanOfMeans))
   sdPlotObject <- sdPlotObject +
     ggplot2::geom_label(data = meanLabelData, mapping = ggplot2::aes(x = x, y = y, label = label), color = colors[5], size = 6) +
-    ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits, name = "Count") +
+    ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits, name = gettext("Count")) +
     jaspGraphs::themeJaspRaw() + jaspGraphs::geom_rangeframe()
   
   sdPlot <- createJaspPlot(title = gettext("Sampling Distribution of the Mean"), width = 700, height = 400)
